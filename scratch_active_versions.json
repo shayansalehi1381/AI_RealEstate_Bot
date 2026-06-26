@@ -1,0 +1,26 @@
+{
+  "Version 11.14.14": {
+    "status": 200,
+    "is_blocked": true,
+    "widget_count": 1,
+    "first_widget_type": "BLOCKING_VIEW"
+  },
+  "Version the-wall-v13-26-0": {
+    "status": 200,
+    "is_blocked": true,
+    "widget_count": 1,
+    "first_widget_type": "BLOCKING_VIEW"
+  },
+  "Version 13.26.0": {
+    "status": 200,
+    "is_blocked": true,
+    "widget_count": 1,
+    "first_widget_type": "BLOCKING_VIEW"
+  },
+  "No app-version headers, only user-agent and standard browser headers": {
+    "status": 200,
+    "is_blocked": true,
+    "widget_count": 1,
+    "first_widget_type": "BLOCKING_VIEW"
+  }
+}

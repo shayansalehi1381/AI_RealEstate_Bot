@@ -1,0 +1,72 @@
+--- TITLE SECTION ---
+Item #0 Type: type.googleapis.com/widgets.LegendTitleRowData
+  Title: ۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی
+  Subtitle: 
+  Keys: ['@type', 'title', 'subtitle', 'has_divider', 'image_url', 'tags', 'show_thumbnail', 'mobile_design', 'high_level_heading', 'padding']
+Item #1 Type: type.googleapis.com/widgets.ExpandableSectionData
+  Title: ۱ هفته پیش در تهران، شهرک ولیعصر جنوبی، خ مسلمی
+  Subtitle: None
+  Keys: ['@type', 'widget_list', 'title', 'icon', 'is_expanded']
+Item #2 Type: type.googleapis.com/widgets.SelectorRowData
+  Title: زنگ خطرهای قبل از معامله
+  Subtitle: None
+  Keys: ['@type', 'title', 'image_url', 'action', 'has_divider', 'has_notification', 'icon', 'notification_text', 'description', 'has_arrow', 'small', 'last_notification_date', 'uid', 'fullwidth', 'truncate_title']
+
+--- DESCRIPTION SECTION ---
+Item #0 Type: type.googleapis.com/widgets.TitleRowData
+  Title: None
+  Text: توضیحات...
+  Keys: ['@type', 'text', 'has_divider', 'color', 'text_color', 'description', 'description_color', 'subtitle', 'subtitle_color', 'text_type', 'type', 'show_required', 'state', 'is_sticky_header']
+Item #1 Type: type.googleapis.com/widgets.DescriptionRowData
+  Title: None
+  Text: ۴۱ متر
+
+✅️✅️✅️طبقه اول روی همکف ۸ تا پله✅️✅️✅️
+
+✅️تک واحدی کلا ۴ واحد ساختمان✅️
+
+✅️سالن پرده خور✅️
+
+✅️کاغذ دیواری ✅️
+
+✅️کف پارکت چوبی✅️
+
+✅️کمد دیواری✅...
+  Keys: ['@type', 'text', 'has_divider', 'is_primary', 'expandable', 'small', 'padded', 'preview_max_line', 'text_alignment']
+
+--- LIST_DATA SECTION ---
+Item #0 Type: type.googleapis.com/widgets.GroupInfoRow
+  Title: None
+  Value: None
+  Items:
+    متراژ: ۴۱
+    ساخت: ۱۳۸۳
+    اتاق: ۱
+Item #1 Type: type.googleapis.com/widgets.UnexpandableRowData
+  Title: تصویر‌ها برای همین ملک است؟
+  Value: بله
+Item #2 Type: type.googleapis.com/widgets.UnexpandableRowData
+  Title: قیمت کل
+  Value: ‏۳,۳۰۰,۰۰۰,۰۰۰ تومان
+Item #3 Type: type.googleapis.com/widgets.UnexpandableRowData
+  Title: قیمت هر متر
+  Value: ‏۸۰,۴۸۷,۰۰۰ تومان
+Item #4 Type: type.googleapis.com/widgets.UnexpandableRowData
+  Title: طبقه
+  Value: ۱
+Item #5 Type: type.googleapis.com/widgets.SectionTitleRowData
+  Title: ویژگی‌ها و امکانات
+  Value: None
+Item #6 Type: type.googleapis.com/widgets.GroupFeatureRow
+  Title: None
+  Value: None
+  Items:
+    آسانسور ندارد: None
+    پارکینگ ندارد: None
+    انباری ندارد: None
+Item #7 Type: type.googleapis.com/widgets.SelectorRowData
+  Title: سایر ویژگی‌ها و امکانات
+  Value: None
+Item #8 Type: type.googleapis.com/widgets.SelectorRowData
+  Title: بررسی و کارشناسی
+  Value: None

@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "is_blocked": true,
+  "widget_count": 1,
+  "first_widget_type": "BLOCKING_VIEW",
+  "title_sample": "نیاز به بروزرسانی",
+  "keys": [
+    "widget_list",
+    "server_action_log",
+    "input_suggestion",
+    "suggestion_list",
+    "last_post_date"
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "name": "POST tehran/real-estate",
+    "status": 200,
+    "is_blocked": true,
+    "first_widget_type": "BLOCKING_VIEW",
+    "widget_count": 1,
+    "keys": [
+      "widget_list",
+      "server_action_log",
+      "input_suggestion",
+      "suggestion_list",
+      "last_post_date"
+    ]
+  },
+  {
+    "name": "POST tehran/residential-sell",
+    "status": 200,
+    "is_blocked": true,
+    "first_widget_type": "BLOCKING_VIEW",
+    "widget_count": 1,
+    "keys": [
+      "widget_list",
+      "server_action_log",
+      "input_suggestion",
+      "suggestion_list",
+      "last_post_date"
+    ]
+  },
+  {
+    "name": "POST 1/residential-sell",
+    "status": 200,
+    "is_blocked": true,
+    "first_widget_type": "BLOCKING_VIEW",
+    "widget_count": 1,
+    "keys": [
+      "widget_list",
+      "server_action_log",
+      "input_suggestion",
+      "suggestion_list",
+      "last_post_date"
+    ]
+  },
+  {
+    "name": "GET tehran/residential-sell",
+    "status": 200,
+    "is_blocked": true,
+    "first_widget_type": "BLOCKING_VIEW",
+    "widget_count": 1,
+    "keys": [
+      "widget_list",
+      "server_action_log",
+      "input_suggestion",
+      "suggestion_list",
+      "last_post_date"
+    ]
+  },
+  {
+    "name": "GET 1/residential-sell",
+    "status": 200,
+    "is_blocked": true,
+    "first_widget_type": "BLOCKING_VIEW",
+    "widget_count": 1,
+    "keys": [
+      "widget_list",
+      "server_action_log",
+      "input_suggestion",
+      "suggestion_list",
+      "last_post_date"
+    ]
+  }
+]

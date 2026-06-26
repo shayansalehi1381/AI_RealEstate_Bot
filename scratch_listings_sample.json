@@ -1,0 +1,73 @@
+[
+  {
+    "text": "نشان کردن",
+    "icon": {
+      "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/bookmark_border.png",
+      "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/bookmark_border.png",
+      "icon_name": "BOOKMARK_BORDER",
+      "icon_color": "ICON_SECONDARY"
+    },
+    "action": {
+      "type": "MAKE_NETWORK_CALL",
+      "payload": {
+        "@type": "type.googleapis.com/widgets.MakeNetworkCallPayload",
+        "grpc_request_path": "/yaad_v2.YaadV2/SetBookmarkV2",
+        "rest_request_path": "/yaad/bookmark-v2",
+        "request_data": {
+          "@type": "type.googleapis.com/yaad_v2.SetBookmarkV2Request.RequestData",
+          "token": "gav4vsr1"
+        },
+        "needs_auth": true
+      }
+    },
+    "alignment": "RIGHT"
+  },
+  {
+    "text": "باز کردن در صفحه جدید",
+    "icon": {
+      "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/add_circle_outline.png",
+      "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/add_circle_outline.png",
+      "icon_name": "ADD_CIRCLE_OUTLINE",
+      "icon_color": "ICON_SECONDARY"
+    },
+    "action": {
+      "type": "VIEW_POST",
+      "payload": {
+        "@type": "type.googleapis.com/widgets.ViewPostPayload",
+        "token": "gav4vsr1",
+        "web_info": {
+          "title": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی",
+          "open_new_tab": true
+        }
+      }
+    },
+    "alignment": "RIGHT"
+  },
+  {
+    "text": "عدم نمایش پست‌های مشابه",
+    "icon": {
+      "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/trash_o.png",
+      "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/trash_o.png",
+      "icon_name": "TRASH_O",
+      "icon_color": "ICON_SECONDARY"
+    },
+    "action": {
+      "type": "MAKE_NETWORK_CALL",
+      "payload": {
+        "@type": "type.googleapis.com/widgets.MakeNetworkCallPayload",
+        "grpc_request_path": "/user_recom_vector.UserRecomVector/NotInterestedInPosts",
+        "rest_request_path": "/v8/recom/posts/not-interested",
+        "request_data": {
+          "@type": "type.googleapis.com/user_recom_vector.NotInterestedInPostsRequest.RequestData",
+          "post_tokens": [
+            "gav4vsr1"
+          ],
+          "source": "f",
+          "search_uid": "e9ebf863-a307-4245-89cc-521c1a7ac224"
+        },
+        "needs_auth": true
+      }
+    },
+    "alignment": "RIGHT"
+  }
+]

@@ -1,0 +1,3358 @@
+{
+  "nb": {
+    "showNoSearchResultNotice": false,
+    "listTopWidgets": [],
+    "listWidgets": [],
+    "listBottomWidgets": [],
+    "sidebarTopWidgets": [],
+    "sidebarBottomWidgets": [],
+    "firstPostDate": null,
+    "filterChips": [],
+    "seoDetails": {},
+    "pagination": null,
+    "isLoading": false,
+    "isLoadingMore": false,
+    "hasSSRUnauthorizedError": false,
+    "isPullingToRefresh": false,
+    "tabs": {},
+    "lastAttemptedFetchLocation": {
+      "pathname": "",
+      "search": ""
+    },
+    "filtersPage": {
+      "widgetList": [],
+      "isLoading": false,
+      "hasSSRUnauthorizedError": false
+    },
+    "searchBar": {},
+    "fabButton": null,
+    "mapDeferredActionLog": null,
+    "mapViewport": {
+      "isLoading": true,
+      "error": null,
+      "data": {
+        "posts": [],
+        "clusters": [],
+        "countText": ""
+      }
+    },
+    "mapData": {
+      "isEnabled": false,
+      "searchThisAreaButton": {
+        "isEnabled": false
+      },
+      "config": {
+        "style": {},
+        "layerIds": [],
+        "clusteringLayerIds": []
+      },
+      "state": {
+        "cameraInfo": {}
+      },
+      "encodedPolygonList": []
+    },
+    "isUserMapViewDisabled": false,
+    "isMapSupported": true,
+    "mapPageState": "DEFAULT",
+    "mapPostsHistory": [],
+    "shouldSyncUrl": false,
+    "suggestionCacheData": [],
+    "isListChangedByMapMove": false
+  },
+  "search": {
+    "rootCat": {
+      "name": "همهٔ آگهی‌ها",
+      "slug": "ROOT",
+      "icon": {},
+      "parent": null,
+      "children": [
+        {
+          "name": "املاک",
+          "slug": "real-estate",
+          "icon": {
+            "iconColor": "var(--black-secondary)",
+            "iconName": "real-estate",
+            "iconURL": {
+              "light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/real_estate.png",
+              "dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/real_estate.png"
+            }
+          },
+          "parent": "ROOT",
+          "children": [
+            {
+              "name": "فروش مسکونی",
+              "slug": "residential-sell",
+              "icon": {},
+              "parent": "real-estate",
+              "children": [
+                {
+                  "name": "آپارتمان",
+                  "slug": "apartment-sell",
+                  "icon": {},
+                  "parent": "residential-sell",
+                  "children": []
+                },
+                {
+                  "name": "خانه و ویلا",
+                  "slug": "house-villa-sell",
+                  "icon": {},
+                  "parent": "residential-sell",
+                  "children": []
+                },
+                {
+                  "name": "زمین و ملک کلنگی",
+                  "slug": "plot-old",
+                  "icon": {},
+                  "parent": "residential-sell",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "اجارهٔ مسکونی",
+              "slug": "residential-rent",
+              "icon": {},
+              "parent": "real-estate",
+              "children": [
+                {
+                  "name": "آپارتمان",
+                  "slug": "apartment-rent",
+                  "icon": {},
+                  "parent": "residential-rent",
+                  "children": []
+                },
+                {
+                  "name": "خانه و ویلا",
+                  "slug": "house-villa-rent",
+                  "icon": {},
+                  "parent": "residential-rent",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "فروش اداری و تجاری",
+              "slug": "commercial-sell",
+              "icon": {},
+              "parent": "real-estate",
+              "children": [
+                {
+                  "name": "دفتر کار، اتاق اداری، مطب",
+                  "slug": "office-sell",
+                  "icon": {},
+                  "parent": "commercial-sell",
+                  "children": []
+                },
+                {
+                  "name": "مغازه و غرفه",
+                  "slug": "shop-sell",
+                  "icon": {},
+                  "parent": "commercial-sell",
+                  "children": []
+                },
+                {
+                  "name": "صنعتی، کشاورزی، تجاری",
+                  "slug": "industry-agriculture-business-sell",
+                  "icon": {},
+                  "parent": "commercial-sell",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "اجارهٔ اداری و تجاری",
+              "slug": "commercial-rent",
+              "icon": {},
+              "parent": "real-estate",
+              "children": [
+                {
+                  "name": "دفتر کار، اتاق اداری، مطب",
+                  "slug": "office-rent",
+                  "icon": {},
+                  "parent": "commercial-rent",
+                  "children": []
+                },
+                {
+                  "name": "مغازه و غرفه",
+                  "slug": "shop-rent",
+                  "icon": {},
+                  "parent": "commercial-rent",
+                  "children": []
+                },
+                {
+                  "name": "صنعتی، کشاورزی، تجاری",
+                  "slug": "industry-agriculture-business-rent",
+                  "icon": {},
+                  "parent": "commercial-rent",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "اجارهٔ کوتاه‌مدت",
+              "slug": "temporary-rent",
+              "icon": {},
+              "parent": "real-estate",
+              "children": [
+                {
+                  "name": "آپارتمان و سوئیت",
+                  "slug": "suite-apartment",
+                  "icon": {},
+                  "parent": "temporary-rent",
+                  "children": []
+                },
+                {
+                  "name": "ویلا و باغ",
+                  "slug": "villa",
+                  "icon": {},
+                  "parent": "temporary-rent",
+                  "children": []
+                },
+                {
+                  "name": "دفتر کار و فضای آموزشی",
+                  "slug": "workspace",
+                  "icon": {},
+                  "parent": "temporary-rent",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "پروژه‌های ساخت‌وساز",
+              "slug": "real-estate-services",
+              "icon": {},
+              "parent": "real-estate",
+              "children": [
+                {
+                  "name": "مشارکت در ساخت",
+                  "slug": "partnership",
+                  "icon": {},
+                  "parent": "real-estate-services",
+                  "children": []
+                },
+                {
+                  "name": "پیش‌فروش",
+                  "slug": "presell",
+                  "icon": {},
+                  "parent": "real-estate-services",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "وسایل نقلیه",
+          "slug": "vehicles",
+          "icon": {
+            "iconColor": "var(--black-secondary)",
+            "iconName": "cat-vehicles",
+            "iconURL": {
+              "light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/cat_vehicles.png",
+              "dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/cat_vehicles.png"
+            }
+          },
+          "parent": "ROOT",
+          "children": [
+            {
+              "name": "خودرو",
+              "slug": "cars",
+              "icon": {},
+              "parent": "vehicles",
+              "children": [
+                {
+                  "name": "سواری و وانت",
+                  "slug": "light",
+                  "icon": {},
+                  "parent": "cars",
+                  "children": []
+                },
+                {
+                  "name": "کلاسیک",
+                  "slug": "classic",
+                  "icon": {},
+                  "parent": "cars",
+                  "children": []
+                },
+                {
+                  "name": "اجاره‌ای",
+                  "slug": "rental",
+                  "icon": {},
+                  "parent": "cars",
+                  "children": []
+                },
+                {
+                  "name": "سنگین",
+                  "slug": "heavy",
+                  "icon": {},
+                  "parent": "cars",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "موتورسیکلت",
+              "slug": "motorcycles",
+              "icon": {},
+              "parent": "vehicles",
+              "children": []
+            },
+            {
+              "name": "قطعات یدکی و لوازم جانبی",
+              "slug": "parts-accessories",
+              "icon": {},
+              "parent": "vehicles",
+              "children": []
+            },
+            {
+              "name": "قایق و سایر وسایل نقلیه",
+              "slug": "boat",
+              "icon": {},
+              "parent": "vehicles",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "کالای دیجیتال",
+          "slug": "electronic-devices",
+          "icon": {
+            "iconColor": "var(--black-secondary)",
+            "iconName": "cat-electronic-devices",
+            "iconURL": {
+              "light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/cat_electronic_devices.png",
+              "dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/cat_electronic_devices.png"
+            }
+          },
+          "parent": "ROOT",
+          "children": [
+            {
+              "name": "موبایل و تبلت",
+              "slug": "mobile-tablet",
+              "icon": {},
+              "parent": "electronic-devices",
+              "children": [
+                {
+                  "name": "موبایل",
+                  "slug": "mobile-phones",
+                  "icon": {},
+                  "parent": "mobile-tablet",
+                  "children": []
+                },
+                {
+                  "name": "تبلت",
+                  "slug": "tablet",
+                  "icon": {},
+                  "parent": "mobile-tablet",
+                  "children": []
+                },
+                {
+                  "name": "لوازم جانبی موبایل و تبلت",
+                  "slug": "mobile-tablet-accessories",
+                  "icon": {},
+                  "parent": "mobile-tablet",
+                  "children": []
+                },
+                {
+                  "name": "سیم‌کارت",
+                  "slug": "sim-card",
+                  "icon": {},
+                  "parent": "mobile-tablet",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "رایانه",
+              "slug": "computers",
+              "icon": {},
+              "parent": "electronic-devices",
+              "children": [
+                {
+                  "name": "رایانه همراه",
+                  "slug": "laptops",
+                  "icon": {},
+                  "parent": "computers",
+                  "children": []
+                },
+                {
+                  "name": "رایانه رومیزی",
+                  "slug": "desktops",
+                  "icon": {},
+                  "parent": "computers",
+                  "children": []
+                },
+                {
+                  "name": "قطعات و لوازم جانبی",
+                  "slug": "parts-and-accessories",
+                  "icon": {},
+                  "parent": "computers",
+                  "children": []
+                },
+                {
+                  "name": "مودم و تجهیزات شبکه",
+                  "slug": "modem-and-network-equipment",
+                  "icon": {},
+                  "parent": "computers",
+                  "children": []
+                },
+                {
+                  "name": "پرینتر، اسکنر، کپی، فکس",
+                  "slug": "printer-scaner-copier",
+                  "icon": {},
+                  "parent": "computers",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "کنسول، بازی‌ ویدئویی و آنلاین",
+              "slug": "game-consoles-and-video-games",
+              "icon": {},
+              "parent": "electronic-devices",
+              "children": []
+            },
+            {
+              "name": "صوتی و تصویری",
+              "slug": "audio-video",
+              "icon": {},
+              "parent": "electronic-devices",
+              "children": [
+                {
+                  "name": "فیلم و موسیقی",
+                  "slug": "movies-and-music",
+                  "icon": {},
+                  "parent": "audio-video",
+                  "children": []
+                },
+                {
+                  "name": "دوربین عکاسی و فیلم‌برداری",
+                  "slug": "camera-camcoders",
+                  "icon": {},
+                  "parent": "audio-video",
+                  "children": []
+                },
+                {
+                  "name": "پخش‌کننده همراه",
+                  "slug": "mp3-player",
+                  "icon": {},
+                  "parent": "audio-video",
+                  "children": []
+                },
+                {
+                  "name": "سیستم صوتی خانگی",
+                  "slug": "stereo-surround",
+                  "icon": {},
+                  "parent": "audio-video",
+                  "children": []
+                },
+                {
+                  "name": "پخش‌کننده DVD و ویدیو",
+                  "slug": "video-dvdplayer",
+                  "icon": {},
+                  "parent": "audio-video",
+                  "children": []
+                },
+                {
+                  "name": "تلویزیون و پروژکتور",
+                  "slug": "tv-projector",
+                  "icon": {},
+                  "parent": "audio-video",
+                  "children": []
+                },
+                {
+                  "name": "دوربین مداربسته",
+                  "slug": "CCTV",
+                  "icon": {},
+                  "parent": "audio-video",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "تلفن رومیزی",
+              "slug": "phone",
+              "icon": {},
+              "parent": "electronic-devices",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "خانه و آشپزخانه",
+          "slug": "home-kitchen",
+          "icon": {
+            "iconColor": "var(--black-secondary)",
+            "iconName": "cat-for-the-home",
+            "iconURL": {
+              "light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/cat_for_the_home.png",
+              "dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/cat_for_the_home.png"
+            }
+          },
+          "parent": "ROOT",
+          "children": [
+            {
+              "name": "لوازم خانگی برقی",
+              "slug": "appliance",
+              "icon": {},
+              "parent": "home-kitchen",
+              "children": [
+                {
+                  "name": "یخچال و فریزر",
+                  "slug": "refrigerator-freezer",
+                  "icon": {},
+                  "parent": "appliance",
+                  "children": []
+                },
+                {
+                  "name": "آب‌سردکن و تصفیه آب",
+                  "slug": "water-cooler-refinery",
+                  "icon": {},
+                  "parent": "appliance",
+                  "children": []
+                },
+                {
+                  "name": "ماشین لباسشویی و خشک‌کن لباس",
+                  "slug": "washing-machines",
+                  "icon": {},
+                  "parent": "appliance",
+                  "children": []
+                },
+                {
+                  "name": "ماشین ظرفشویی",
+                  "slug": "dishwasher",
+                  "icon": {},
+                  "parent": "appliance",
+                  "children": []
+                },
+                {
+                  "name": "جاروبرقی، جارو شارژی، بخارشو",
+                  "slug": "vacuums-cleaner",
+                  "icon": {},
+                  "parent": "appliance",
+                  "children": []
+                },
+                {
+                  "name": "اتو و لوازم اتو",
+                  "slug": "steam-iron",
+                  "icon": {},
+                  "parent": "appliance",
+                  "children": []
+                },
+                {
+                  "name": "آبمیوه‌گیر و آب‌مرکبات‌گیر",
+                  "slug": "juicers",
+                  "icon": {},
+                  "parent": "appliance",
+                  "children": []
+                },
+                {
+                  "name": "خردکن، آسیاب، غذاساز",
+                  "slug": "food-mill",
+                  "icon": {},
+                  "parent": "appliance",
+                  "children": []
+                },
+                {
+                  "name": "سماور، چای‌ساز، قهوه‌ساز",
+                  "slug": "drink-maker",
+                  "icon": {},
+                  "parent": "appliance",
+                  "children": []
+                },
+                {
+                  "name": "اجاق گاز و لوازم برقی پخت‌وپز",
+                  "slug": "oven-baking-appliances",
+                  "icon": {},
+                  "parent": "appliance",
+                  "children": []
+                },
+                {
+                  "name": "هود",
+                  "slug": "range-hood",
+                  "icon": {},
+                  "parent": "appliance",
+                  "children": []
+                },
+                {
+                  "name": "سایر لوازم برقی",
+                  "slug": "other-appliances",
+                  "icon": {},
+                  "parent": "appliance",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "ظروف و لوازم آشپزخانه",
+              "slug": "kitchen-utensils",
+              "icon": {},
+              "parent": "home-kitchen",
+              "children": [
+                {
+                  "name": "سفره، حوله، دستمال آشپزخانه",
+                  "slug": "tablecloths",
+                  "icon": {},
+                  "parent": "kitchen-utensils",
+                  "children": []
+                },
+                {
+                  "name": "آب‌چکان و نظم‌دهنده ظروف",
+                  "slug": "container-organizers",
+                  "icon": {},
+                  "parent": "kitchen-utensils",
+                  "children": []
+                },
+                {
+                  "name": "قوری، کتری، قهوه‌ساز دستی",
+                  "slug": "pot-kettle",
+                  "icon": {},
+                  "parent": "kitchen-utensils",
+                  "children": []
+                },
+                {
+                  "name": "ظروف سرو و پذیرایی",
+                  "slug": "home-catering",
+                  "icon": {},
+                  "parent": "kitchen-utensils",
+                  "children": []
+                },
+                {
+                  "name": "ظروف نگهدارنده، پلاستیکی، یک‌بارمصرف",
+                  "slug": "containers",
+                  "icon": {},
+                  "parent": "kitchen-utensils",
+                  "children": []
+                },
+                {
+                  "name": "ظروف پخت‌وپز",
+                  "slug": "cooking-utensils",
+                  "icon": {},
+                  "parent": "kitchen-utensils",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "خوردنی و آشامیدنی",
+              "slug": "food-and-drink",
+              "icon": {},
+              "parent": "home-kitchen",
+              "children": []
+            },
+            {
+              "name": "خیاطی و بافتنی",
+              "slug": "sewing-knitting",
+              "icon": {},
+              "parent": "home-kitchen",
+              "children": [
+                {
+                  "name": "چرخ خیاطی و ریسندگی",
+                  "slug": "sewing-machine",
+                  "icon": {},
+                  "parent": "sewing-knitting",
+                  "children": []
+                },
+                {
+                  "name": "لوازم خیاطی و بافتنی",
+                  "slug": "sewing-accessories",
+                  "icon": {},
+                  "parent": "sewing-knitting",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "مبلمان و صنایع چوب",
+              "slug": "furniture-wood",
+              "icon": {},
+              "parent": "home-kitchen",
+              "children": [
+                {
+                  "name": "مبلمان خانگی و میز عسلی",
+                  "slug": "furniture",
+                  "icon": {},
+                  "parent": "furniture-wood",
+                  "children": []
+                },
+                {
+                  "name": "میز و صندلی غذاخوری",
+                  "slug": "dining-table",
+                  "icon": {},
+                  "parent": "furniture-wood",
+                  "children": []
+                },
+                {
+                  "name": "بوفه، ویترین، کنسول",
+                  "slug": "buffet-showcases",
+                  "icon": {},
+                  "parent": "furniture-wood",
+                  "children": []
+                },
+                {
+                  "name": "کتابخانه، شلف، قفسه‌های دیواری",
+                  "slug": "bookcase-shelf",
+                  "icon": {},
+                  "parent": "furniture-wood",
+                  "children": []
+                },
+                {
+                  "name": "جاکفشی، کمد، دراور",
+                  "slug": "shoe-rack-drawer",
+                  "icon": {},
+                  "parent": "furniture-wood",
+                  "children": []
+                },
+                {
+                  "name": "تخت و سرویس خواب",
+                  "slug": "bed-service",
+                  "icon": {},
+                  "parent": "furniture-wood",
+                  "children": []
+                },
+                {
+                  "name": "میز تلفن",
+                  "slug": "phone-desk",
+                  "icon": {},
+                  "parent": "furniture-wood",
+                  "children": []
+                },
+                {
+                  "name": "میز تلویزیون",
+                  "slug": "tv-stand",
+                  "icon": {},
+                  "parent": "furniture-wood",
+                  "children": []
+                },
+                {
+                  "name": "میز تحریر و کامپیوتر",
+                  "slug": "desk",
+                  "icon": {},
+                  "parent": "furniture-wood",
+                  "children": []
+                },
+                {
+                  "name": "مبلمان اداری",
+                  "slug": "office-decoration",
+                  "icon": {},
+                  "parent": "furniture-wood",
+                  "children": []
+                },
+                {
+                  "name": "صندلی و نیمکت",
+                  "slug": "chair-bench",
+                  "icon": {},
+                  "parent": "furniture-wood",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "نور و روشنایی",
+              "slug": "home-lighting",
+              "icon": {},
+              "parent": "home-kitchen",
+              "children": [
+                {
+                  "name": "لوستر و چراغ آویز",
+                  "slug": "chandeliers",
+                  "icon": {},
+                  "parent": "home-lighting",
+                  "children": []
+                },
+                {
+                  "name": "چراغ خواب و آباژور",
+                  "slug": "lampshade",
+                  "icon": {},
+                  "parent": "home-lighting",
+                  "children": []
+                },
+                {
+                  "name": "ریسه و چراغ تزئینی",
+                  "slug": "yarn-lights",
+                  "icon": {},
+                  "parent": "home-lighting",
+                  "children": []
+                },
+                {
+                  "name": "لامپ و چراغ",
+                  "slug": "lamps",
+                  "icon": {},
+                  "parent": "home-lighting",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "فرش، گلیم، موکت",
+              "slug": "carpet-moquette",
+              "icon": {},
+              "parent": "home-kitchen",
+              "children": [
+                {
+                  "name": "فرش",
+                  "slug": "carpet",
+                  "icon": {},
+                  "parent": "carpet-moquette",
+                  "children": []
+                },
+                {
+                  "name": "تابلو فرش",
+                  "slug": "pictorial-carpet",
+                  "icon": {},
+                  "parent": "carpet-moquette",
+                  "children": []
+                },
+                {
+                  "name": "روفرشی",
+                  "slug": "rubber-carpet",
+                  "icon": {},
+                  "parent": "carpet-moquette",
+                  "children": []
+                },
+                {
+                  "name": "پادری",
+                  "slug": "mat",
+                  "icon": {},
+                  "parent": "carpet-moquette",
+                  "children": []
+                },
+                {
+                  "name": "موکت",
+                  "slug": "moquette",
+                  "icon": {},
+                  "parent": "carpet-moquette",
+                  "children": []
+                },
+                {
+                  "name": "گلیم، جاجیم، گبه",
+                  "slug": "rugs-woolen-cloth",
+                  "icon": {},
+                  "parent": "carpet-moquette",
+                  "children": []
+                },
+                {
+                  "name": "پشتی",
+                  "slug": "lumbar-pillow",
+                  "icon": {},
+                  "parent": "carpet-moquette",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "تشک، روتختی، رختخواب",
+              "slug": "sleep-goods",
+              "icon": {},
+              "parent": "home-kitchen",
+              "children": [
+                {
+                  "name": "رختخواب، بالش، پتو",
+                  "slug": "bed-pillow-blanket",
+                  "icon": {},
+                  "parent": "sleep-goods",
+                  "children": []
+                },
+                {
+                  "name": "تشک تختخواب",
+                  "slug": "mattress",
+                  "icon": {},
+                  "parent": "sleep-goods",
+                  "children": []
+                },
+                {
+                  "name": "سرویس روتختی",
+                  "slug": "bed-sheet",
+                  "icon": {},
+                  "parent": "sleep-goods",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "لوازم دکوری و تزئینی",
+              "slug": "decoration",
+              "icon": {},
+              "parent": "home-kitchen",
+              "children": [
+                {
+                  "name": "پرده، رانر، رومیزی",
+                  "slug": "curtains-table-cover",
+                  "icon": {},
+                  "parent": "decoration",
+                  "children": []
+                },
+                {
+                  "name": "آینه",
+                  "slug": "mirror",
+                  "icon": {},
+                  "parent": "decoration",
+                  "children": []
+                },
+                {
+                  "name": "ساعت دیواری و تزئینی",
+                  "slug": "wall-clock",
+                  "icon": {},
+                  "parent": "decoration",
+                  "children": []
+                },
+                {
+                  "name": "تابلو، نقاشی، عکس",
+                  "slug": "paintings-picture",
+                  "icon": {},
+                  "parent": "decoration",
+                  "children": []
+                },
+                {
+                  "name": "مجسمه، تندیس، ماکت",
+                  "slug": "figurines",
+                  "icon": {},
+                  "parent": "decoration",
+                  "children": []
+                },
+                {
+                  "name": "گل مصنوعی",
+                  "slug": "artificial-flower",
+                  "icon": {},
+                  "parent": "decoration",
+                  "children": []
+                },
+                {
+                  "name": "گل و گیاه طبیعی",
+                  "slug": "natural-plants",
+                  "icon": {},
+                  "parent": "decoration",
+                  "children": []
+                },
+                {
+                  "name": "صنایع دستی و سایر لوازم تزئینی",
+                  "slug": "crafts",
+                  "icon": {},
+                  "parent": "decoration",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "تهویه، سرمایش، گرمایش",
+              "slug": "ventilation-cooling-heating",
+              "icon": {},
+              "parent": "home-kitchen",
+              "children": [
+                {
+                  "name": "آبگرمکن، پکیج، شوفاژ",
+                  "slug": "water-heater-package-radiator",
+                  "icon": {},
+                  "parent": "ventilation-cooling-heating",
+                  "children": []
+                },
+                {
+                  "name": "بخاری، هیتر، شومینه",
+                  "slug": "stoves-heaters-fireplaces",
+                  "icon": {},
+                  "parent": "ventilation-cooling-heating",
+                  "children": []
+                },
+                {
+                  "name": "کولر آبی",
+                  "slug": "water-cooler",
+                  "icon": {},
+                  "parent": "ventilation-cooling-heating",
+                  "children": []
+                },
+                {
+                  "name": "کولر گازی و فن‌کوئل",
+                  "slug": "air-conditioning-fan-coil",
+                  "icon": {},
+                  "parent": "ventilation-cooling-heating",
+                  "children": []
+                },
+                {
+                  "name": "پنکه و تصفیه‌کنندهٔ هوا",
+                  "slug": "fan-ventilator-humidifier",
+                  "icon": {},
+                  "parent": "ventilation-cooling-heating",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "شست‌وشو و نظافت",
+              "slug": "washing-cleaning",
+              "icon": {},
+              "parent": "home-kitchen",
+              "children": [
+                {
+                  "name": "مواد شوینده و دستمال کاغذی",
+                  "slug": "detergent-tissue",
+                  "icon": {},
+                  "parent": "washing-cleaning",
+                  "children": []
+                },
+                {
+                  "name": "لوازم نظافت",
+                  "slug": "cleaning-supplies",
+                  "icon": {},
+                  "parent": "washing-cleaning",
+                  "children": []
+                },
+                {
+                  "name": "بندرخت و رخت‌آویز",
+                  "slug": "clothes-rack",
+                  "icon": {},
+                  "parent": "washing-cleaning",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "حمام و سرویس بهداشتی",
+              "slug": "bathrooms",
+              "icon": {},
+              "parent": "home-kitchen",
+              "children": [
+                {
+                  "name": "لوازم حمام",
+                  "slug": "bathroom-accessories",
+                  "icon": {},
+                  "parent": "bathrooms",
+                  "children": []
+                },
+                {
+                  "name": "لوازم سرویس بهداشتی",
+                  "slug": "wc-accessories",
+                  "icon": {},
+                  "parent": "bathrooms",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "خدمات",
+          "slug": "services",
+          "icon": {
+            "iconColor": "var(--black-secondary)",
+            "iconName": "cat-services",
+            "iconURL": {
+              "light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/cat_services.png",
+              "dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/cat_services.png"
+            }
+          },
+          "parent": "ROOT",
+          "children": [
+            {
+              "name": "سفر اشتراکی",
+              "slug": "ride-sharing",
+              "icon": {},
+              "parent": "services",
+              "children": []
+            },
+            {
+              "name": "موتور و ماشین",
+              "slug": "car-and-motor",
+              "icon": {},
+              "parent": "services",
+              "children": []
+            },
+            {
+              "name": "پذیرایی، مراسم",
+              "slug": "catering",
+              "icon": {},
+              "parent": "services",
+              "children": []
+            },
+            {
+              "name": "رایانه‌ای و موبایل",
+              "slug": "computer-and-mobile",
+              "icon": {},
+              "parent": "services",
+              "children": []
+            },
+            {
+              "name": "مالی، حسابداری، بیمه",
+              "slug": "accounting-and-finance",
+              "icon": {},
+              "parent": "services",
+              "children": []
+            },
+            {
+              "name": "حمل و نقل",
+              "slug": "transport",
+              "icon": {},
+              "parent": "services",
+              "children": []
+            },
+            {
+              "name": "پیشه و مهارت",
+              "slug": "craftsmen",
+              "icon": {},
+              "parent": "services",
+              "children": []
+            },
+            {
+              "name": "آرایشگری و زیبایی",
+              "slug": "beauty-and-haircare",
+              "icon": {},
+              "parent": "services",
+              "children": []
+            },
+            {
+              "name": "نظافت",
+              "slug": "cleaning",
+              "icon": {},
+              "parent": "services",
+              "children": []
+            },
+            {
+              "name": "باغبانی و درختکاری",
+              "slug": "garden-and-landscaping",
+              "icon": {},
+              "parent": "services",
+              "children": []
+            },
+            {
+              "name": "آموزشی",
+              "slug": "teaching",
+              "icon": {},
+              "parent": "services",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "وسایل شخصی",
+          "slug": "personal",
+          "icon": {
+            "iconColor": "var(--black-secondary)",
+            "iconName": "cat-personal",
+            "iconURL": {
+              "light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/cat_personal.png",
+              "dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/cat_personal.png"
+            }
+          },
+          "parent": "ROOT",
+          "children": [
+            {
+              "name": "کیف، کفش، لباس",
+              "slug": "clothing-and-shoes",
+              "icon": {},
+              "parent": "personal",
+              "children": [
+                {
+                  "name": "کیف، کفش، کمربند",
+                  "slug": "shoes-belt-bag",
+                  "icon": {},
+                  "parent": "clothing-and-shoes",
+                  "children": []
+                },
+                {
+                  "name": "لباس",
+                  "slug": "clothing",
+                  "icon": {},
+                  "parent": "clothing-and-shoes",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "زیورآلات و اکسسوری",
+              "slug": "jewelry-and-watches",
+              "icon": {},
+              "parent": "personal",
+              "children": [
+                {
+                  "name": "ساعت",
+                  "slug": "watches",
+                  "icon": {},
+                  "parent": "jewelry-and-watches",
+                  "children": []
+                },
+                {
+                  "name": "جواهرات",
+                  "slug": "jewelry",
+                  "icon": {},
+                  "parent": "jewelry-and-watches",
+                  "children": []
+                },
+                {
+                  "name": "بدلیجات",
+                  "slug": "rhinestones",
+                  "icon": {},
+                  "parent": "jewelry-and-watches",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "آرایشی، بهداشتی، درمانی",
+              "slug": "health-beauty",
+              "icon": {},
+              "parent": "personal",
+              "children": []
+            },
+            {
+              "name": "کفش و لباس بچه",
+              "slug": "childrens-clothing-and-shoe",
+              "icon": {},
+              "parent": "personal",
+              "children": []
+            },
+            {
+              "name": "وسایل بچه و اسباب‌بازی",
+              "slug": "baby-and-toys",
+              "icon": {},
+              "parent": "personal",
+              "children": [
+                {
+                  "name": "اسباب‌بازی بچه",
+                  "slug": "personal-toys",
+                  "icon": {},
+                  "parent": "baby-and-toys",
+                  "children": []
+                },
+                {
+                  "name": "کالسکه و لوازم جانبی",
+                  "slug": "strollers-and-accessories",
+                  "icon": {},
+                  "parent": "baby-and-toys",
+                  "children": []
+                },
+                {
+                  "name": "تخت و صندلی بچه",
+                  "slug": "child-car-seat",
+                  "icon": {},
+                  "parent": "baby-and-toys",
+                  "children": []
+                },
+                {
+                  "name": "اسباب و اثاث بچه",
+                  "slug": "childrens-furniture",
+                  "icon": {},
+                  "parent": "baby-and-toys",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "لوازم التحریر",
+              "slug": "stationery",
+              "icon": {},
+              "parent": "personal",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "سرگرمی و فراغت",
+          "slug": "leisure-hobbies",
+          "icon": {
+            "iconColor": "var(--black-secondary)",
+            "iconName": "cat-leisure-hobbies",
+            "iconURL": {
+              "light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/cat_leisure_hobbies.png",
+              "dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/cat_leisure_hobbies.png"
+            }
+          },
+          "parent": "ROOT",
+          "children": [
+            {
+              "name": "بلیت",
+              "slug": "ticket",
+              "icon": {},
+              "parent": "leisure-hobbies",
+              "children": [
+                {
+                  "name": "کنسرت",
+                  "slug": "concert",
+                  "icon": {},
+                  "parent": "ticket",
+                  "children": []
+                },
+                {
+                  "name": "تئاتر و سینما",
+                  "slug": "theatre-and-cinema",
+                  "icon": {},
+                  "parent": "ticket",
+                  "children": []
+                },
+                {
+                  "name": "کارت هدیه و تخفیف",
+                  "slug": "gift-certificate",
+                  "icon": {},
+                  "parent": "ticket",
+                  "children": []
+                },
+                {
+                  "name": "مسابقه‌ها و مکان‌های ورزشی",
+                  "slug": "tickets-sports",
+                  "icon": {},
+                  "parent": "ticket",
+                  "children": []
+                },
+                {
+                  "name": "ورزشی",
+                  "slug": "sport",
+                  "icon": {},
+                  "parent": "ticket",
+                  "children": []
+                },
+                {
+                  "name": "اتوبوس، مترو، قطار",
+                  "slug": "bus-metro-train",
+                  "icon": {},
+                  "parent": "ticket",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "تور و چارتر",
+              "slug": "travel-packages",
+              "icon": {},
+              "parent": "leisure-hobbies",
+              "children": []
+            },
+            {
+              "name": "کتاب و مجله",
+              "slug": "book-student-literature",
+              "icon": {},
+              "parent": "leisure-hobbies",
+              "children": [
+                {
+                  "name": "آموزشی",
+                  "slug": "educational",
+                  "icon": {},
+                  "parent": "book-student-literature",
+                  "children": []
+                },
+                {
+                  "name": "ادبی",
+                  "slug": "literary",
+                  "icon": {},
+                  "parent": "book-student-literature",
+                  "children": []
+                },
+                {
+                  "name": "تاریخی",
+                  "slug": "historical",
+                  "icon": {},
+                  "parent": "book-student-literature",
+                  "children": []
+                },
+                {
+                  "name": "مذهبی",
+                  "slug": "religious",
+                  "icon": {},
+                  "parent": "book-student-literature",
+                  "children": []
+                },
+                {
+                  "name": "مجلات",
+                  "slug": "magazines",
+                  "icon": {},
+                  "parent": "book-student-literature",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "دوچرخه، اسکیت، اسکوتر",
+              "slug": "bicycle",
+              "icon": {},
+              "parent": "leisure-hobbies",
+              "children": []
+            },
+            {
+              "name": "حیوانات",
+              "slug": "animals",
+              "icon": {},
+              "parent": "leisure-hobbies",
+              "children": [
+                {
+                  "name": "گربه",
+                  "slug": "cat",
+                  "icon": {},
+                  "parent": "animals",
+                  "children": []
+                },
+                {
+                  "name": "موش و خرگوش",
+                  "slug": "rodents-rabbits",
+                  "icon": {},
+                  "parent": "animals",
+                  "children": []
+                },
+                {
+                  "name": "خزنده",
+                  "slug": "reptile",
+                  "icon": {},
+                  "parent": "animals",
+                  "children": []
+                },
+                {
+                  "name": "پرنده",
+                  "slug": "birds",
+                  "icon": {},
+                  "parent": "animals",
+                  "children": []
+                },
+                {
+                  "name": "ماهی",
+                  "slug": "fish",
+                  "icon": {},
+                  "parent": "animals",
+                  "children": []
+                },
+                {
+                  "name": "لوازم جانبی",
+                  "slug": "accessories",
+                  "icon": {},
+                  "parent": "animals",
+                  "children": []
+                },
+                {
+                  "name": "حیوانات مزرعه",
+                  "slug": "farm-animals",
+                  "icon": {},
+                  "parent": "animals",
+                  "children": []
+                },
+                {
+                  "name": "سگ",
+                  "slug": "dog",
+                  "icon": {},
+                  "parent": "animals",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "کلکسیون و سرگرمی",
+              "slug": "hobby-collectibles",
+              "icon": {},
+              "parent": "leisure-hobbies",
+              "children": [
+                {
+                  "name": "سکه، تمبر، اسکناس",
+                  "slug": "coin-stamp",
+                  "icon": {},
+                  "parent": "hobby-collectibles",
+                  "children": []
+                },
+                {
+                  "name": "اشیاء عتیقه",
+                  "slug": "historical-objects",
+                  "icon": {},
+                  "parent": "hobby-collectibles",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "آلات موسیقی",
+              "slug": "musical-instruments",
+              "icon": {},
+              "parent": "leisure-hobbies",
+              "children": [
+                {
+                  "name": "گیتار، بیس، امپلیفایر",
+                  "slug": "guitar-bass-amplifier",
+                  "icon": {},
+                  "parent": "musical-instruments",
+                  "children": []
+                },
+                {
+                  "name": "سازهای بادی",
+                  "slug": "wind",
+                  "icon": {},
+                  "parent": "musical-instruments",
+                  "children": []
+                },
+                {
+                  "name": "پیانو، کیبورد، آکاردئون",
+                  "slug": "piano-keyboard",
+                  "icon": {},
+                  "parent": "musical-instruments",
+                  "children": []
+                },
+                {
+                  "name": "سازهای سنتی",
+                  "slug": "traditional",
+                  "icon": {},
+                  "parent": "musical-instruments",
+                  "children": []
+                },
+                {
+                  "name": "درام و پرکاشن",
+                  "slug": "drums-percussion",
+                  "icon": {},
+                  "parent": "musical-instruments",
+                  "children": []
+                },
+                {
+                  "name": "ویولن",
+                  "slug": "violins",
+                  "icon": {},
+                  "parent": "musical-instruments",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "ورزش و تناسب اندام",
+              "slug": "sport-leisure",
+              "icon": {},
+              "parent": "leisure-hobbies",
+              "children": [
+                {
+                  "name": "ورزش‌های توپی",
+                  "slug": "ball-sports",
+                  "icon": {},
+                  "parent": "sport-leisure",
+                  "children": []
+                },
+                {
+                  "name": "کوهنوردی و کمپینگ",
+                  "slug": "camping-outdoor",
+                  "icon": {},
+                  "parent": "sport-leisure",
+                  "children": []
+                },
+                {
+                  "name": "غواصی و ورزش‌های آبی",
+                  "slug": "diving-watersports",
+                  "icon": {},
+                  "parent": "sport-leisure",
+                  "children": []
+                },
+                {
+                  "name": "ماهیگیری",
+                  "slug": "fishing",
+                  "icon": {},
+                  "parent": "sport-leisure",
+                  "children": []
+                },
+                {
+                  "name": "تجهیزات ورزشی",
+                  "slug": "training",
+                  "icon": {},
+                  "parent": "sport-leisure",
+                  "children": []
+                },
+                {
+                  "name": "ورزش‌های زمستانی",
+                  "slug": "winter-sports",
+                  "icon": {},
+                  "parent": "sport-leisure",
+                  "children": []
+                },
+                {
+                  "name": "اسب و تجهیزات اسب‌سواری",
+                  "slug": "horses-equestrian",
+                  "icon": {},
+                  "parent": "sport-leisure",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "اسباب‌‌بازی",
+              "slug": "leisure-hobbies-toys",
+              "icon": {},
+              "parent": "leisure-hobbies",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "تجهیزات و صنعتی",
+          "slug": "tools-materials-equipment",
+          "icon": {
+            "iconColor": "var(--black-secondary)",
+            "iconName": "cat-businesses",
+            "iconURL": {
+              "light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/cat_businesses.png",
+              "dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/cat_businesses.png"
+            }
+          },
+          "parent": "ROOT",
+          "children": [
+            {
+              "name": "مصالح و تجهیزات ساختمان",
+              "slug": "building-equipment",
+              "icon": {},
+              "parent": "tools-materials-equipment",
+              "children": []
+            },
+            {
+              "name": "ابزارآلات",
+              "slug": "toolbox",
+              "icon": {},
+              "parent": "tools-materials-equipment",
+              "children": []
+            },
+            {
+              "name": "ماشین‌آلات صنعتی",
+              "slug": "industrial-machinery",
+              "icon": {},
+              "parent": "tools-materials-equipment",
+              "children": []
+            },
+            {
+              "name": "تجهیزات کسب‌وکار",
+              "slug": "work-equipment",
+              "icon": {},
+              "parent": "tools-materials-equipment",
+              "children": [
+                {
+                  "name": "پزشکی",
+                  "slug": "medical-equipment",
+                  "icon": {},
+                  "parent": "work-equipment",
+                  "children": []
+                },
+                {
+                  "name": "فروشگاه و مغازه",
+                  "slug": "shop-and-cash",
+                  "icon": {},
+                  "parent": "work-equipment",
+                  "children": []
+                },
+                {
+                  "name": "کافی‌شاپ و رستوران",
+                  "slug": "cafe-and-restaurant",
+                  "icon": {},
+                  "parent": "work-equipment",
+                  "children": []
+                },
+                {
+                  "name": "آرایشگاه و سالن‌های زیبایی",
+                  "slug": "barbershop-and-beautysalon",
+                  "icon": {},
+                  "parent": "work-equipment",
+                  "children": []
+                },
+                {
+                  "name": "دفتر کار",
+                  "slug": "offices",
+                  "icon": {},
+                  "parent": "work-equipment",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "عمده‌فروشی",
+              "slug": "batch",
+              "icon": {},
+              "parent": "tools-materials-equipment",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "استخدام و کاریابی",
+          "slug": "jobs",
+          "icon": {
+            "iconColor": "var(--black-secondary)",
+            "iconName": "cat-jobs",
+            "iconURL": {
+              "light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/cat_jobs.png",
+              "dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/cat_jobs.png"
+            }
+          },
+          "parent": "ROOT",
+          "children": [
+            {
+              "name": "اداری و مدیریت",
+              "slug": "administration-and-hr",
+              "icon": {},
+              "parent": "jobs",
+              "children": []
+            },
+            {
+              "name": "سرایداری و نظافت",
+              "slug": "janitorial-cleaning",
+              "icon": {},
+              "parent": "jobs",
+              "children": []
+            },
+            {
+              "name": "معماری، عمران و ساختمانی",
+              "slug": "construction-craft",
+              "icon": {},
+              "parent": "jobs",
+              "children": []
+            },
+            {
+              "name": "خدمات فروشگاه و رستوران",
+              "slug": "shop-restaurant",
+              "icon": {},
+              "parent": "jobs",
+              "children": []
+            },
+            {
+              "name": "رایانه و فناوری اطلاعات",
+              "slug": "computer-and-it",
+              "icon": {},
+              "parent": "jobs",
+              "children": []
+            },
+            {
+              "name": "مالی، حسابداری، حقوقی",
+              "slug": "accounting-finance-legal",
+              "icon": {},
+              "parent": "jobs",
+              "children": []
+            },
+            {
+              "name": "بازاریابی و فروش",
+              "slug": "sales-marketing",
+              "icon": {},
+              "parent": "jobs",
+              "children": []
+            },
+            {
+              "name": "صنعتی، فنی، مهندسی",
+              "slug": "industrial-technology",
+              "icon": {},
+              "parent": "jobs",
+              "children": []
+            },
+            {
+              "name": "آموزشی",
+              "slug": "education",
+              "icon": {},
+              "parent": "jobs",
+              "children": []
+            },
+            {
+              "name": "حمل و نقل",
+              "slug": "transportation",
+              "icon": {},
+              "parent": "jobs",
+              "children": []
+            },
+            {
+              "name": "درمانی، زیبایی، بهداشتی",
+              "slug": "care-health-beauty",
+              "icon": {},
+              "parent": "jobs",
+              "children": []
+            },
+            {
+              "name": "هنری و رسانه",
+              "slug": "media-advertising",
+              "icon": {},
+              "parent": "jobs",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "realTimeQuery": "",
+    "categoriesHasError": false,
+    "shouldSelectCategory": null,
+    "searchData": {
+      "query": "",
+      "page": "",
+      "formData": {}
+    },
+    "showSearchAssistantSuggestion": false
+  },
+  "navBar": {
+    "hasSubmit": true,
+    "hasSupport": true,
+    "hasChat": true,
+    "hasSearch": true,
+    "hasNavTitle": false,
+    "hasMyDivar": true,
+    "hasCategories": true,
+    "hasSelectCity": true,
+    "hasSearchAssistant": false,
+    "hasSearchAssistantTitle": false,
+    "shouldShowShadow": true
+  },
+  "note": {
+    "hasNote": false,
+    "syncCount": 0
+  },
+  "appMeta": {
+    "cityChanged": false,
+    "isSearchEngine": false,
+    "ip": "46.143.111.248",
+    "realIP": "46.143.111.248, 127.0.0.6",
+    "countryCode": "IR",
+    "isWebView": false,
+    "error": null
+  },
+  "currentPost": {
+    "renderPostSuccess": true,
+    "sourceType": "direct_link",
+    "getContactBlocked": false,
+    "getContactBlockedError": null,
+    "post": {
+      "seo": {
+        "title": "فروش ۴۱متر _ طبقه اول _ شهرک ولیعصر _ تک واحدی در تهران - ۱ تیر ۱۴۰۵",
+        "description": "آگهی ۴۱متر _ طبقه اول _ شهرک ولیعصر _ تک واحدی در دیوار تهران",
+        "androidPackageName": "ir.divar",
+        "androidAppUrl": "android-app://ir.divar/http/v/۴۱متر _ طبقه اول _ شهرک ولیعصر _ تک واحدی/gav4vsr1/",
+        "webInfo": {
+          "title": "۴۱متر _ طبقه اول _ شهرک ولیعصر _ تک واحدی",
+          "district_persian": "شهرک ولیعصر جنوبی",
+          "city_persian": "تهران",
+          "category_slug_persian": "فروش آپارتمان"
+        },
+        "unavailableAfter": "2026-07-16T17:01:43.517372",
+        "breadcrumbs": [
+          {
+            "name": "فروش آپارتمان",
+            "searchData": {
+              "formData": {
+                "category": {
+                  "str": {
+                    "value": "apartment-sell"
+                  }
+                },
+                "districts": {
+                  "repeated_string": {
+                    "value": [
+                      "194"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "name": "فروش مسکونی",
+            "searchData": {
+              "formData": {
+                "category": {
+                  "str": {
+                    "value": "residential-sell"
+                  }
+                },
+                "districts": {
+                  "repeated_string": {
+                    "value": [
+                      "194"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "name": "املاک",
+            "searchData": {
+              "formData": {
+                "category": {
+                  "str": {
+                    "value": "real-estate"
+                  }
+                },
+                "districts": {
+                  "repeated_string": {
+                    "value": [
+                      "194"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "name": "شهرک ولیعصر جنوبی",
+            "searchData": {
+              "formData": {
+                "districts": {
+                  "repeated_string": {
+                    "value": [
+                      "194"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "name": "1",
+            "searchData": {
+              "formData": {}
+            }
+          },
+          {
+            "name": "دیوار",
+            "searchData": {
+              "formData": {}
+            }
+          }
+        ],
+        "imageUrl": "https://s100.divarcdn.com/static/photo/neda/post/6ie1XmWmZ0r5u2Swb_ePBA/41f8689a-4b4a-4bf0-9a07-1f2582415e78.jpg"
+      },
+      "city": {
+        "id": "1",
+        "slug": "tehran",
+        "parent": "904",
+        "name": "تهران"
+      },
+      "contact": {
+        "apply_enabled": false,
+        "contact_encrypted_data": "",
+        "action_log": {
+          "server_side_info": {
+            "info": {
+              "@type": "type.googleapis.com/action_log.ContactInfoInfo",
+              "post_token": "gav4vsr1",
+              "source_view": "",
+              "event_id": "",
+              "method_name": "GetContactWeb",
+              "experimental_api_enabled": false,
+              "contact_uuid": "ac2159ea-fc77-4673-9bdb-e973cb6f7b73",
+              "contact_layer_experiment_id": 0,
+              "tracker_session_id": "",
+              "call_method": "UNKNOWN"
+            },
+            "item_type": {
+              "type": "CONTACT_INFO"
+            }
+          },
+          "enabled": true
+        },
+        "tracker_session_id": "",
+        "shopLinkEnabled": false,
+        "chatEnabled": true,
+        "chatAssistantEnabled": false,
+        "isExperimentEnabled": false,
+        "suspicionAlert": null,
+        "mainButtonOverride": {},
+        "contactUUID": "ac2159ea-fc77-4673-9bdb-e973cb6f7b73",
+        "isSecureCallEnabled": false
+      },
+      "loading": false,
+      "token": "gav4vsr1",
+      "analytics": {
+        "cat1": "real-estate",
+        "cat2": "residential-sell",
+        "cat3": "apartment-sell",
+        "city": "tehran"
+      },
+      "sections": {
+        "BREADCRUMB": [
+          {
+            "widgetType": "BREADCRUMB",
+            "visibilityConditions": [],
+            "uid": "8f9566da-9a1f-463c-946d-b894b7fe7889",
+            "normalizerId": "6639a175-d51f-4494-98ed-8cc793186c1d",
+            "dto": {
+              "widget_type": "BREADCRUMB",
+              "data": {
+                "@type": "type.googleapis.com/widgets.BreadcrumbData",
+                "parent_items": [
+                  {
+                    "title": "املاک",
+                    "action": {
+                      "type": "OPEN_POSTLIST_PAGE_GRPC",
+                      "payload": {
+                        "@type": "type.googleapis.com/widgets.OpenPostListPageGRPCPayload",
+                        "search_data": {
+                          "form_data": {
+                            "data": {
+                              "category": {
+                                "str": {
+                                  "value": "real-estate"
+                                }
+                              }
+                            },
+                            "online_request_response_data": {}
+                          },
+                          "query": "",
+                          "query_input_type": "UNKNOWN"
+                        },
+                        "source_view": "CATEGORY_BREAD_CRUMB",
+                        "tooltip": "",
+                        "refresh": false,
+                        "source_view_str": "CATEGORY_BREAD_CRUMB",
+                        "is_not_link": false,
+                        "referer": ""
+                      },
+                      "page_pop_link": false
+                    }
+                  },
+                  {
+                    "title": "فروش مسکونی",
+                    "action": {
+                      "type": "OPEN_POSTLIST_PAGE_GRPC",
+                      "payload": {
+                        "@type": "type.googleapis.com/widgets.OpenPostListPageGRPCPayload",
+                        "search_data": {
+                          "form_data": {
+                            "data": {
+                              "category": {
+                                "str": {
+                                  "value": "residential-sell"
+                                }
+                              }
+                            },
+                            "online_request_response_data": {}
+                          },
+                          "query": "",
+                          "query_input_type": "UNKNOWN"
+                        },
+                        "source_view": "CATEGORY_BREAD_CRUMB",
+                        "tooltip": "",
+                        "refresh": false,
+                        "source_view_str": "CATEGORY_BREAD_CRUMB",
+                        "is_not_link": false,
+                        "referer": ""
+                      },
+                      "page_pop_link": false
+                    }
+                  },
+                  {
+                    "title": "فروش آپارتمان",
+                    "action": {
+                      "type": "OPEN_POSTLIST_PAGE_GRPC",
+                      "payload": {
+                        "@type": "type.googleapis.com/widgets.OpenPostListPageGRPCPayload",
+                        "search_data": {
+                          "form_data": {
+                            "data": {
+                              "category": {
+                                "str": {
+                                  "value": "apartment-sell"
+                                }
+                              }
+                            },
+                            "online_request_response_data": {}
+                          },
+                          "query": "",
+                          "query_input_type": "UNKNOWN"
+                        },
+                        "source_view": "CATEGORY_BREAD_CRUMB",
+                        "tooltip": "",
+                        "refresh": false,
+                        "source_view_str": "CATEGORY_BREAD_CRUMB",
+                        "is_not_link": false,
+                        "referer": ""
+                      },
+                      "page_pop_link": false
+                    }
+                  }
+                ],
+                "current_page_title": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی",
+                "padded": true
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "8f9566da-9a1f-463c-946d-b894b7fe7889",
+            "__NORMALIZED_WIDGET_V2__": true
+          }
+        ],
+        "TITLE": [
+          {
+            "widgetType": "LEGEND_TITLE_ROW",
+            "visibilityConditions": [],
+            "uid": "1f417a17-a9c4-458a-93e8-d6300da485c0",
+            "normalizerId": "57817b10-c8dc-44bc-bb65-aea4f2563163",
+            "dto": {
+              "widget_type": "LEGEND_TITLE_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.LegendTitleRowData",
+                "title": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی",
+                "subtitle": "",
+                "has_divider": false,
+                "image_url": "",
+                "tags": [],
+                "show_thumbnail": false,
+                "mobile_design": false,
+                "high_level_heading": true,
+                "padding": "NO_PADDING"
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "1f417a17-a9c4-458a-93e8-d6300da485c0",
+            "__NORMALIZED_WIDGET_V2__": true
+          },
+          {
+            "widgetType": "EXPANDABLE_SECTION",
+            "visibilityConditions": [],
+            "uid": "bf84ab6c-c203-4f78-a66c-969bca92500e",
+            "normalizerId": "895b5a6e-2bb6-4ae2-b3cb-0cca2cb3c5a9",
+            "dto": {
+              "widget_type": "EXPANDABLE_SECTION",
+              "data": {
+                "@type": "type.googleapis.com/widgets.ExpandableSectionData",
+                "widget_list": [
+                  {
+                    "widget_type": "DESCRIPTION_ROW",
+                    "data": {
+                      "@type": "type.googleapis.com/widgets.DescriptionRowData",
+                      "text": "انتشار آگهی: ۲۵ خرداد ۱۴۰۵، ۱۷:۰۱\nآخرین نردبان: ۱ تیر ۱۴۰۵، ۱۰:۱۷\nآخرین به‌روز‌رسانی: ۳ تیر ۱۴۰۵، ۱۰:۱۷",
+                      "has_divider": false,
+                      "is_primary": true,
+                      "expandable": false,
+                      "small": true,
+                      "padded": false,
+                      "preview_max_line": 0,
+                      "text_alignment": "RIGHT"
+                    },
+                    "visibility_condition": [],
+                    "uid": ""
+                  }
+                ],
+                "title": "۱ هفته پیش در تهران، شهرک ولیعصر جنوبی، خ مسلمی",
+                "icon": {
+                  "image_url_dark": "",
+                  "image_url_light": "",
+                  "icon_name": "UNKNOWN",
+                  "icon_color": "UNKNOWN"
+                },
+                "is_expanded": false
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "bf84ab6c-c203-4f78-a66c-969bca92500e",
+            "__NORMALIZED_WIDGET_V2__": true
+          },
+          {
+            "widgetType": "SELECTOR_ROW",
+            "visibilityConditions": [],
+            "uid": "00f1f84b-0f4e-4000-a97a-8370b81a066f",
+            "normalizerId": "b603cca7-cf15-409d-b710-f904aaa38153",
+            "dto": {
+              "widget_type": "SELECTOR_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.SelectorRowData",
+                "title": "زنگ خطرهای قبل از معامله",
+                "image_url": "",
+                "action": {
+                  "type": "OPEN_PAGE",
+                  "payload": {
+                    "@type": "type.googleapis.com/widgets.OpenPagePayload",
+                    "request_http_method": "POST",
+                    "request_data": {
+                      "@type": "type.googleapis.com/post_api_v2.GetFraudAlertPageRequest.Data",
+                      "category": "apartment-sell"
+                    },
+                    "page": "UNKNOWN_PAGE",
+                    "specification": {
+                      "@type": "type.googleapis.com/widgets.OpenPagePayload.SimplePageSpecification",
+                      "has_bottom_navbar": false,
+                      "has_search": false,
+                      "search_placeholder": "",
+                      "navigation_button": "BACK",
+                      "disable_silent_fetch": false
+                    },
+                    "page_type": "SIMPLE_PAGE",
+                    "is_modal": true,
+                    "rest_request_path": "/v8/postview/fraud-alert",
+                    "grpc_request_path": "/post_api_v2.PostApi/GetFraudAlertPage"
+                  },
+                  "page_pop_link": false
+                },
+                "has_divider": true,
+                "has_notification": false,
+                "icon": {
+                  "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/warning.png",
+                  "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/warning.png",
+                  "icon_name": "WARNING",
+                  "icon_color": "ICON_SECONDARY"
+                },
+                "notification_text": "",
+                "description": "",
+                "has_arrow": true,
+                "small": false,
+                "last_notification_date": "0001-01-01T00:00:00Z",
+                "uid": "",
+                "fullwidth": false,
+                "truncate_title": false
+              },
+              "action_log": {
+                "server_side_info": {
+                  "info": {
+                    "@type": "type.googleapis.com/action_log.PostWarningInfo",
+                    "post_token": "gav4vsr1"
+                  },
+                  "item_type": {
+                    "type": "POST_WARNING"
+                  }
+                },
+                "enabled": true
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "00f1f84b-0f4e-4000-a97a-8370b81a066f",
+            "__NORMALIZED_WIDGET_V2__": true
+          }
+        ],
+        "DESCRIPTION": [
+          {
+            "widgetType": "TITLE_ROW",
+            "visibilityConditions": [],
+            "uid": "b4551313-41fd-4d41-ae2b-84ef35a1dd54",
+            "normalizerId": "b7c23cd0-5beb-458b-90a8-490636c4bedc",
+            "dto": {
+              "widget_type": "TITLE_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.TitleRowData",
+                "text": "توضیحات",
+                "has_divider": false,
+                "color": "",
+                "text_color": "TEXT_PRIMARY",
+                "description": "",
+                "description_color": "UNKNOWN",
+                "subtitle": "",
+                "subtitle_color": "UNKNOWN",
+                "text_type": "SECONDARY",
+                "type": "UNKNOWN_TYPE",
+                "show_required": false,
+                "state": "TITLE_ROW_STATE_UNKNOWN",
+                "is_sticky_header": false
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "b4551313-41fd-4d41-ae2b-84ef35a1dd54",
+            "__NORMALIZED_WIDGET_V2__": true
+          },
+          {
+            "widgetType": "DESCRIPTION_ROW",
+            "visibilityConditions": [],
+            "uid": "e5ff8168-824d-4179-8fb2-fbdf14bfe942",
+            "normalizerId": "9667a2b4-aef6-47b4-8b30-7d5f5e0fbd06",
+            "dto": {
+              "widget_type": "DESCRIPTION_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.DescriptionRowData",
+                "text": "۴۱ متر\n\n✅️✅️✅️طبقه اول روی همکف ۸ تا پله✅️✅️✅️\n\n✅️تک واحدی کلا ۴ واحد ساختمان✅️\n\n✅️سالن پرده خور✅️\n\n✅️کاغذ دیواری ✅️\n\n✅️کف پارکت چوبی✅️\n\n✅️کمد دیواری✅️\n\n✅️کابینت ام دی اف گاز رو میزی باکس یخچال✅️\n\n✅️سرویس حمام و دستشویی تمام سنگ✅️\n\nسند تک برگ\nبدون ریالی خرج\nگذر ۱۰ متری\nقابلیت دریافت وام تا ۱۲۸۰\nمبلغ ۵۰۰ تومان رهن کسر شده از مبلغ کل\nفروشنده واقعی\nنما سنگ\n۱۸ سال ساخت\nمشاعات نقاشی شده\n✅️✅️ بی نظیر از لحاظ نقشه ✅️✅️\n✅️✅️غرق نور دو طرف نورگیر میباشد✅️✅️",
+                "has_divider": false,
+                "is_primary": true,
+                "expandable": false,
+                "small": false,
+                "padded": false,
+                "preview_max_line": 0,
+                "text_alignment": "RIGHT"
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "e5ff8168-824d-4179-8fb2-fbdf14bfe942",
+            "__NORMALIZED_WIDGET_V2__": true
+          }
+        ],
+        "IMAGE": [
+          {
+            "widgetType": "IMAGE_CAROUSEL",
+            "visibilityConditions": [],
+            "uid": "219e8576-1c29-493e-b87f-e74b77130af9",
+            "normalizerId": "a17365da-b583-4bfe-b89f-a04503080255",
+            "dto": {
+              "widget_type": "IMAGE_CAROUSEL",
+              "data": {
+                "@type": "type.googleapis.com/widgets.ImageCarouselData",
+                "items": [
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/o2UtqZGfFtMenMBcSxjYEA/41f8689a-4b4a-4bf0-9a07-1f2582415e78.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/voh4Wfw_M-DoaK0txjELGA/41f8689a-4b4a-4bf0-9a07-1f2582415e78.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/4CGAKfv7djiRXDbBSteRSw/6c6c3628-4e3d-483e-80ed-9b2df76c9fee.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/mPekif4jzz700eLOXlj64g/6c6c3628-4e3d-483e-80ed-9b2df76c9fee.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/5QjO2paWz2oysGtasHliWg/bbcac648-0d4b-4343-b953-41eb2589fa54.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/_WlILgm7mYCCkmxyPkGeiw/bbcac648-0d4b-4343-b953-41eb2589fa54.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/GFykWCOcPLu6JcBqz-V3Yg/b4912c80-7cf5-4776-8572-ad0125add279.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/OOl2t6pIRHUfMZhPa0XLmA/b4912c80-7cf5-4776-8572-ad0125add279.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/e3xsmL3meEoR7RXm5vfKEQ/bb3dad1a-3147-41e0-b204-23a2af1f4992.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/N7YcH2lx9ZnmNryO4WJYUQ/bb3dad1a-3147-41e0-b204-23a2af1f4992.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/osv-a0BuX4xsbgmHJ1Zdmw/c45dbeb5-b3d8-4514-8f05-722a916aa83b.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/AsV-dvH5ljd98amKDqgfZA/c45dbeb5-b3d8-4514-8f05-722a916aa83b.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/mGXDMRkRnvSEO7KDoq5eiw/49a57d5c-0f3f-4265-b73e-09aa3384cc00.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/FUEKC6NrClfxsssT20oSjw/49a57d5c-0f3f-4265-b73e-09aa3384cc00.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/0qPO29-mwXcXL-g2hgXoow/25f43344-1373-49bd-a4e8-eaac73882410.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/Yk3EqcBXKPrLSJe_IkCoJQ/25f43344-1373-49bd-a4e8-eaac73882410.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/fxrNt1k5-yU9wL7Kwxgpeg/c046d3c5-03a3-4052-8fed-9ec4a79e5427.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/lVlGu4TFC-QlUqX5N8PQQQ/c046d3c5-03a3-4052-8fed-9ec4a79e5427.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/d6PGlsvHUDXSvqdy7ld_AQ/19a24f03-b47c-4217-9636-56444dc75ef4.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/YYNj4OP14nmpz-7i1G-rGw/19a24f03-b47c-4217-9636-56444dc75ef4.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/uX1wkxHduNEX1tAmokxfXg/c3334b3f-900b-4796-a506-5454cd6dc5c3.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/e7lt85wzBY5jO-ftelBZ9A/c3334b3f-900b-4796-a506-5454cd6dc5c3.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/f1KMZkv-92R1YZ7rTpirww/5028f2a6-acb4-4f17-90c9-fc5b3d3393f6.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/J1QnaHhgDS0ncQNGMsf3Vw/5028f2a6-acb4-4f17-90c9-fc5b3d3393f6.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/4H5PIJECIQsObg_14x_fdw/c3be7372-0c9f-495b-8c1c-52ead0145cf6.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/E_lzLXNpYQ2qsxP8RUl-4Q/c3be7372-0c9f-495b-8c1c-52ead0145cf6.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/ZLpnSy4rXFWB9uyfiN6pFg/067f40db-a727-43d3-83b2-9bd8974c7beb.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/Tww-1tm-eySJvpP7k9DWAg/067f40db-a727-43d3-83b2-9bd8974c7beb.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/N23JPPvganoibE2hBJDOfA/d4fe962f-028a-4354-82a5-82b78a2a2173.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/IiHZnhJmyoDpl2SNHQYKcA/d4fe962f-028a-4354-82a5-82b78a2a2173.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/-oHHYFgohK1KuKICcYeYbg/c57021c4-a72c-4148-ba90-addc360ca477.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/uogC7Najhlj4yuRRTmv7rg/c57021c4-a72c-4148-ba90-addc360ca477.webp"
+                    },
+                    "video_url": ""
+                  },
+                  {
+                    "image_url": "",
+                    "image": {
+                      "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/N00wKpmiR0KOpJndQmLM8w/152e34fc-a6ac-465d-96d4-cc194355f632.webp",
+                      "alt": "۴۱متر / طبقه اول / شهرک ولیعصر / تک واحدی|فروش آپارتمان|تهران, شهرک ولیعصر جنوبی|دیوار",
+                      "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/0NEWPut94R2zuBzVqgQ1LQ/152e34fc-a6ac-465d-96d4-cc194355f632.webp"
+                    },
+                    "video_url": ""
+                  }
+                ],
+                "padded": false,
+                "image_aspect_ratio": {
+                  "dynamic_aspect_ratio": {
+                    "height": 3,
+                    "width": 4
+                  }
+                },
+                "has_preview": true,
+                "has_thumbnails": true,
+                "scale_type": "CENTER_CROP",
+                "show_tooltip": true,
+                "tooltip_data": {
+                  "icon": {
+                    "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/white_primary/v1/fullscreen.png",
+                    "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/white_primary/v1/fullscreen.png",
+                    "icon_name": "FULLSCREEN",
+                    "icon_color": "WHITE_PRIMARY"
+                  },
+                  "text": "۱۷"
+                }
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "219e8576-1c29-493e-b87f-e74b77130af9",
+            "__NORMALIZED_WIDGET_V2__": true
+          }
+        ],
+        "LIST_DATA": [
+          {
+            "widgetType": "GROUP_INFO_ROW",
+            "visibilityConditions": [],
+            "uid": "fe98cdae-1613-4137-bb37-8cfb88862f09",
+            "normalizerId": "6a81a539-6ef0-4572-89ac-4d78fd8ab154",
+            "dto": {
+              "widget_type": "GROUP_INFO_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.GroupInfoRow",
+                "items": [
+                  {
+                    "title": "متراژ",
+                    "value": "۴۱"
+                  },
+                  {
+                    "title": "ساخت",
+                    "value": "۱۳۸۳"
+                  },
+                  {
+                    "title": "اتاق",
+                    "value": "۱"
+                  }
+                ],
+                "has_divider": true
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "fe98cdae-1613-4137-bb37-8cfb88862f09",
+            "__NORMALIZED_WIDGET_V2__": true
+          },
+          {
+            "widgetType": "UNEXPANDABLE_ROW",
+            "visibilityConditions": [],
+            "uid": "502f9203-b7a9-4230-801f-9d83a2138e43",
+            "normalizerId": "00b2dce9-f206-4c80-b952-a0356a2d6114",
+            "dto": {
+              "widget_type": "UNEXPANDABLE_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+                "title": "تصویر‌ها برای همین ملک است؟",
+                "value": "بله",
+                "has_divider": true,
+                "compact": false,
+                "has_copy_to_clipboard": false,
+                "send_action_log_on_copy": false
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "502f9203-b7a9-4230-801f-9d83a2138e43",
+            "__NORMALIZED_WIDGET_V2__": true
+          },
+          {
+            "widgetType": "UNEXPANDABLE_ROW",
+            "visibilityConditions": [],
+            "uid": "9d9e7b76-b2f5-4fbc-a716-14355bdcb198",
+            "normalizerId": "f112c1d9-d734-4970-aebe-42a14e2e9908",
+            "dto": {
+              "widget_type": "UNEXPANDABLE_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+                "title": "قیمت کل",
+                "value": "‏۳,۳۰۰,۰۰۰,۰۰۰ تومان",
+                "has_divider": true,
+                "compact": false,
+                "has_copy_to_clipboard": false,
+                "send_action_log_on_copy": false
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "9d9e7b76-b2f5-4fbc-a716-14355bdcb198",
+            "__NORMALIZED_WIDGET_V2__": true
+          },
+          {
+            "widgetType": "UNEXPANDABLE_ROW",
+            "visibilityConditions": [],
+            "uid": "b152095b-28fb-4859-948e-bf40f8ecbc37",
+            "normalizerId": "f7ebfa73-9478-4369-9920-0f28f70722d6",
+            "dto": {
+              "widget_type": "UNEXPANDABLE_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+                "title": "قیمت هر متر",
+                "value": "‏۸۰,۴۸۷,۰۰۰ تومان",
+                "has_divider": true,
+                "compact": false,
+                "has_copy_to_clipboard": false,
+                "send_action_log_on_copy": false
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "b152095b-28fb-4859-948e-bf40f8ecbc37",
+            "__NORMALIZED_WIDGET_V2__": true
+          },
+          {
+            "widgetType": "UNEXPANDABLE_ROW",
+            "visibilityConditions": [],
+            "uid": "3a4e645d-fcb2-40c3-99a8-68e809bd001d",
+            "normalizerId": "75728cbe-593d-405f-81ed-7e4ca633fa3a",
+            "dto": {
+              "widget_type": "UNEXPANDABLE_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+                "title": "طبقه",
+                "value": "۱",
+                "has_divider": true,
+                "compact": false,
+                "has_copy_to_clipboard": false,
+                "send_action_log_on_copy": false
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "3a4e645d-fcb2-40c3-99a8-68e809bd001d",
+            "__NORMALIZED_WIDGET_V2__": true
+          },
+          {
+            "widgetType": "SECTION_TITLE_ROW",
+            "visibilityConditions": [],
+            "uid": "60399b24-5f3d-4f99-9b47-4604d6502b92",
+            "normalizerId": "fc61ae49-5f0f-42ac-a2d6-9ff34ae19b45",
+            "dto": {
+              "widget_type": "SECTION_TITLE_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.SectionTitleRowData",
+                "title": "ویژگی‌ها و امکانات",
+                "subtitle": "",
+                "image_url": "",
+                "padded": false,
+                "action_title": "",
+                "title_color": "TEXT_PRIMARY",
+                "padding": "ALT"
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "60399b24-5f3d-4f99-9b47-4604d6502b92",
+            "__NORMALIZED_WIDGET_V2__": true
+          },
+          {
+            "widgetType": "GROUP_FEATURE_ROW",
+            "visibilityConditions": [],
+            "uid": "b9c21713-b61e-4365-a10c-e00c8c00f795",
+            "normalizerId": "31b2d764-dbe0-4d98-85b5-9fb645e13df4",
+            "dto": {
+              "widget_type": "GROUP_FEATURE_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.GroupFeatureRow",
+                "items": [
+                  {
+                    "title": "آسانسور ندارد",
+                    "icon": {
+                      "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_hint/v1/elevator.png",
+                      "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_hint/v1/elevator.png",
+                      "icon_name": "ELEVATOR",
+                      "icon_color": "ICON_HINT"
+                    },
+                    "available": false
+                  },
+                  {
+                    "title": "پارکینگ ندارد",
+                    "icon": {
+                      "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_hint/v1/parking.png",
+                      "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_hint/v1/parking.png",
+                      "icon_name": "PARKING",
+                      "icon_color": "ICON_HINT"
+                    },
+                    "available": false
+                  },
+                  {
+                    "title": "انباری ندارد",
+                    "icon": {
+                      "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_hint/v1/cabinet.png",
+                      "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_hint/v1/cabinet.png",
+                      "icon_name": "CABINET",
+                      "icon_color": "ICON_HINT"
+                    },
+                    "available": false
+                  }
+                ],
+                "action_text": "",
+                "has_divider": true
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "b9c21713-b61e-4365-a10c-e00c8c00f795",
+            "__NORMALIZED_WIDGET_V2__": true
+          },
+          {
+            "widgetType": "SELECTOR_ROW",
+            "visibilityConditions": [],
+            "uid": "5bb02e2b-5b2f-47df-8179-0fda75dc4311",
+            "normalizerId": "e5b634e9-d457-49e4-bb95-5571cadf28ac",
+            "dto": {
+              "widget_type": "SELECTOR_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.SelectorRowData",
+                "title": "سایر ویژگی‌ها و امکانات",
+                "image_url": "",
+                "action": {
+                  "type": "LOAD_MODAL_PAGE",
+                  "payload": {
+                    "@type": "type.googleapis.com/widgets.LoadModalPagePayload",
+                    "modal_page": {
+                      "title": "ویژگی‌ها و امکانات",
+                      "widget_list": [
+                        {
+                          "widget_type": "TITLE_ROW",
+                          "data": {
+                            "@type": "type.googleapis.com/widgets.TitleRowData",
+                            "text": "ویژگی‌ها",
+                            "has_divider": true,
+                            "color": "",
+                            "text_color": "TEXT_PRIMARY",
+                            "description": "",
+                            "description_color": "UNKNOWN",
+                            "subtitle": "",
+                            "subtitle_color": "UNKNOWN",
+                            "type": "UNKNOWN_TYPE",
+                            "show_required": false,
+                            "state": "TITLE_ROW_STATE_UNKNOWN",
+                            "is_sticky_header": false
+                          },
+                          "visibility_condition": [],
+                          "uid": ""
+                        },
+                        {
+                          "widget_type": "UNEXPANDABLE_ROW",
+                          "data": {
+                            "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+                            "title": "تعداد واحد در طبقه",
+                            "value": "۱",
+                            "has_divider": true,
+                            "compact": false,
+                            "has_copy_to_clipboard": false,
+                            "send_action_log_on_copy": false
+                          },
+                          "visibility_condition": [],
+                          "uid": ""
+                        },
+                        {
+                          "widget_type": "UNEXPANDABLE_ROW",
+                          "data": {
+                            "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+                            "title": "نمای ساختمان",
+                            "value": "سنگ",
+                            "has_divider": true,
+                            "compact": false,
+                            "has_copy_to_clipboard": false,
+                            "send_action_log_on_copy": false
+                          },
+                          "visibility_condition": [],
+                          "uid": ""
+                        },
+                        {
+                          "widget_type": "TITLE_ROW",
+                          "data": {
+                            "@type": "type.googleapis.com/widgets.TitleRowData",
+                            "text": "امکانات",
+                            "has_divider": true,
+                            "color": "",
+                            "text_color": "TEXT_PRIMARY",
+                            "description": "",
+                            "description_color": "UNKNOWN",
+                            "subtitle": "",
+                            "subtitle_color": "UNKNOWN",
+                            "type": "UNKNOWN_TYPE",
+                            "show_required": false,
+                            "state": "TITLE_ROW_STATE_UNKNOWN",
+                            "is_sticky_header": false
+                          },
+                          "visibility_condition": [],
+                          "uid": ""
+                        },
+                        {
+                          "widget_type": "FEATURE_ROW",
+                          "data": {
+                            "@type": "type.googleapis.com/widgets.FeatureRowData",
+                            "title": "آسانسور ندارد",
+                            "image_url": "",
+                            "image_color": "UNKNOWN",
+                            "has_divider": true,
+                            "icon": {
+                              "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/elevator.png",
+                              "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/elevator.png",
+                              "icon_name": "ELEVATOR",
+                              "icon_color": "ICON_SECONDARY"
+                            },
+                            "disabled": false,
+                            "text_color": "UNKNOWN"
+                          },
+                          "visibility_condition": [],
+                          "uid": ""
+                        },
+                        {
+                          "widget_type": "FEATURE_ROW",
+                          "data": {
+                            "@type": "type.googleapis.com/widgets.FeatureRowData",
+                            "title": "پارکینگ ندارد",
+                            "image_url": "",
+                            "image_color": "UNKNOWN",
+                            "has_divider": true,
+                            "icon": {
+                              "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/parking.png",
+                              "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/parking.png",
+                              "icon_name": "PARKING",
+                              "icon_color": "ICON_SECONDARY"
+                            },
+                            "disabled": false,
+                            "text_color": "UNKNOWN"
+                          },
+                          "visibility_condition": [],
+                          "uid": ""
+                        },
+                        {
+                          "widget_type": "FEATURE_ROW",
+                          "data": {
+                            "@type": "type.googleapis.com/widgets.FeatureRowData",
+                            "title": "انباری ندارد",
+                            "image_url": "",
+                            "image_color": "UNKNOWN",
+                            "has_divider": false,
+                            "icon": {
+                              "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/cabinet.png",
+                              "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/cabinet.png",
+                              "icon_name": "CABINET",
+                              "icon_color": "ICON_SECONDARY"
+                            },
+                            "disabled": false,
+                            "text_color": "UNKNOWN"
+                          },
+                          "visibility_condition": [],
+                          "uid": ""
+                        }
+                      ],
+                      "has_close_button": false
+                    }
+                  },
+                  "page_pop_link": false
+                },
+                "has_divider": true,
+                "has_notification": false,
+                "icon": {
+                  "image_url_dark": "",
+                  "image_url_light": "",
+                  "icon_name": "UNKNOWN",
+                  "icon_color": "UNKNOWN"
+                },
+                "notification_text": "",
+                "description": "",
+                "has_arrow": true,
+                "small": false,
+                "last_notification_date": "0001-01-01T00:00:00Z",
+                "uid": "",
+                "fullwidth": true,
+                "truncate_title": false
+              },
+              "action_log": {
+                "server_side_info": {
+                  "info": {
+                    "@type": "type.googleapis.com/action_log.ViewPostFeaturesInfo",
+                    "post_token": "gav4vsr1"
+                  },
+                  "item_type": {
+                    "type": "VIEW_POST_FEATURES"
+                  }
+                },
+                "enabled": true
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "5bb02e2b-5b2f-47df-8179-0fda75dc4311",
+            "__NORMALIZED_WIDGET_V2__": true
+          },
+          {
+            "widgetType": "SELECTOR_ROW",
+            "visibilityConditions": [],
+            "uid": "8d23e95f-0ec1-4757-8225-670a0769e9fd",
+            "normalizerId": "ffb58b99-ea2c-4e6a-9dd8-c3dfe9b64500",
+            "dto": {
+              "widget_type": "SELECTOR_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.SelectorRowData",
+                "title": "بررسی و کارشناسی",
+                "image_url": "",
+                "action": {
+                  "type": "OPEN_PAGE",
+                  "payload": {
+                    "@type": "type.googleapis.com/widgets.OpenPagePayload",
+                    "request_http_method": "POST",
+                    "request_data": {
+                      "@type": "type.googleapis.com/service_providers.GetServiceProvidersPageRequest.RequestData",
+                      "source_v2": "DEMAND_POST",
+                      "filter": {
+                        "service_types": [
+                          "REPORT_INSPECTION"
+                        ],
+                        "city_id": 1,
+                        "category": "apartment-sell",
+                        "post_token": "gav4vsr1",
+                        "touchpoint": "DEMAND_POST",
+                        "app_slugs": []
+                      },
+                      "action_data_builder": {
+                        "conversation_id": "gav4vsr1",
+                        "post_token": "gav4vsr1",
+                        "ticket_uuid": "",
+                        "return_url": "",
+                        "user_side": "",
+                        "business_token": "",
+                        "touchpoint": "DEMAND_POST",
+                        "is_bottomsheet": false,
+                        "source": "DEMAND_POST",
+                        "lead_source": "DEMAND"
+                      },
+                      "display_data": {
+                        "page_title": "بررسی و کارشناسی",
+                        "page_description": ""
+                      },
+                      "trace_id": "3aaa1982-9303-4272-9135-bdaece80fa62",
+                      "source": "DEMAND_POST",
+                      "lead_source": "DEMAND"
+                    },
+                    "page": "UNKNOWN_PAGE",
+                    "specification": {
+                      "@type": "type.googleapis.com/widgets.OpenPagePayload.SimplePageSpecification",
+                      "has_bottom_navbar": false,
+                      "has_search": false,
+                      "search_placeholder": "",
+                      "navigation_button": "UNKNOWN",
+                      "disable_silent_fetch": false
+                    },
+                    "page_type": "SIMPLE_PAGE",
+                    "is_modal": true,
+                    "rest_request_path": "/v8/open-platform/service-providers",
+                    "grpc_request_path": "/service_providers.ServiceProviders/GetServiceProvidersPage"
+                  },
+                  "page_pop_link": false
+                },
+                "has_divider": true,
+                "has_notification": false,
+                "icon": {
+                  "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/article-magnifier.png",
+                  "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/article-magnifier.png",
+                  "icon_name": "ARTICLE_MAGNIFIER",
+                  "icon_color": "ICON_SECONDARY"
+                },
+                "notification_text": "",
+                "description": "",
+                "has_arrow": true,
+                "small": false,
+                "last_notification_date": "0001-01-01T00:00:00Z",
+                "uid": "",
+                "fullwidth": false,
+                "truncate_title": false
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "8d23e95f-0ec1-4757-8225-670a0769e9fd",
+            "__NORMALIZED_WIDGET_V2__": true
+          }
+        ],
+        "TAGS": [
+          {
+            "widgetType": "WRAPPER_ROW",
+            "visibilityConditions": [],
+            "uid": "bba60844-c011-4add-bfe6-2d1d718e09e6",
+            "normalizerId": "9ac5e246-561c-4cbf-b366-8397c36a2b19",
+            "dto": {
+              "widget_type": "WRAPPER_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.WrapperRowData",
+                "chip_list": {
+                  "chips": [
+                    {
+                      "text": "فروش آپارتمان",
+                      "type": "ACTION",
+                      "style": "NORMAL",
+                      "rounded": false,
+                      "small": false,
+                      "action": {
+                        "type": "OPEN_POSTLIST_PAGE_GRPC",
+                        "payload": {
+                          "@type": "type.googleapis.com/widgets.OpenPostListPageGRPCPayload",
+                          "search_data": {
+                            "form_data": {
+                              "data": {
+                                "category": {
+                                  "str": {
+                                    "value": "apartment-sell"
+                                  }
+                                }
+                              },
+                              "online_request_response_data": {}
+                            },
+                            "query": "",
+                            "query_input_type": "UNKNOWN"
+                          },
+                          "source_view": "CATEGORY_BREAD_CRUMB",
+                          "tooltip": "",
+                          "refresh": false,
+                          "source_view_str": "CATEGORY_BREAD_CRUMB",
+                          "is_not_link": false,
+                          "referer": ""
+                        },
+                        "page_pop_link": false
+                      }
+                    },
+                    {
+                      "text": "فروش آپارتمان در شهرک ولیعصر جنوبی",
+                      "type": "ACTION",
+                      "style": "NORMAL",
+                      "rounded": false,
+                      "small": false,
+                      "action": {
+                        "type": "OPEN_POSTLIST_PAGE_GRPC",
+                        "payload": {
+                          "@type": "type.googleapis.com/widgets.OpenPostListPageGRPCPayload",
+                          "search_data": {
+                            "form_data": {
+                              "data": {
+                                "category": {
+                                  "str": {
+                                    "value": "apartment-sell"
+                                  }
+                                },
+                                "districts": {
+                                  "repeated_string": {
+                                    "value": [
+                                      "194"
+                                    ]
+                                  }
+                                }
+                              },
+                              "online_request_response_data": {}
+                            },
+                            "query": "",
+                            "query_input_type": "UNKNOWN"
+                          },
+                          "source_view": "CATEGORY_BREAD_CRUMB",
+                          "tooltip": "",
+                          "refresh": false,
+                          "source_view_str": "CATEGORY_BREAD_CRUMB",
+                          "is_not_link": false,
+                          "referer": ""
+                        },
+                        "page_pop_link": false
+                      }
+                    }
+                  ]
+                },
+                "padded": false
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "bba60844-c011-4add-bfe6-2d1d718e09e6",
+            "__NORMALIZED_WIDGET_V2__": true
+          }
+        ],
+        "MAP": [
+          {
+            "widgetType": "MAP_ROW",
+            "visibilityConditions": [],
+            "uid": "543a6c95-8770-4d23-a785-e9567c5fb4f0",
+            "normalizerId": "0548bb34-d207-4cb9-b59f-9840766f3584",
+            "dto": {
+              "widget_type": "MAP_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.MapRowData",
+                "location": {
+                  "type": "FUZZY",
+                  "fuzzy_data": {
+                    "point": {
+                      "latitude": 35.64166691922891,
+                      "longitude": 51.343631260745425
+                    },
+                    "radius": 500
+                  }
+                },
+                "image_url": "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXPPuUrV8xazuQk7T2TrScPpLMj6RoS4Dis1JbGEeikbqkg==&is_nearby=true",
+                "preview_type": "STATIC_IMAGE"
+              },
+              "action_log": {
+                "server_side_info": {
+                  "info": {
+                    "@type": "type.googleapis.com/action_log.MapInfo",
+                    "post_token": "gav4vsr1"
+                  },
+                  "item_type": {
+                    "type": "MAP"
+                  }
+                },
+                "enabled": true
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "543a6c95-8770-4d23-a785-e9567c5fb4f0",
+            "__NORMALIZED_WIDGET_V2__": true
+          }
+        ],
+        "NOTE": [
+          {
+            "widgetType": "NOTE",
+            "visibilityConditions": [],
+            "uid": "86016ec3-d88b-4232-97e6-937b669d5a40",
+            "normalizerId": "d2beb89b-2872-4170-9173-db76a748d471",
+            "dto": {
+              "widget_type": "NOTE",
+              "data": {
+                "@type": "type.googleapis.com/widgets.NoteData",
+                "title": "یادداشت من",
+                "button_title": "ویرایش یادداشت",
+                "post_token": "gav4vsr1",
+                "icon_button": {
+                  "icon": {
+                    "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/more_vert.png",
+                    "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/more_vert.png",
+                    "icon_name": "MORE_VERT",
+                    "icon_color": "ICON_SECONDARY"
+                  },
+                  "action": {
+                    "type": "LOAD_MENU",
+                    "payload": {
+                      "@type": "type.googleapis.com/widgets.LoadMenuPayload",
+                      "menu": {
+                        "title": "",
+                        "items": [
+                          {
+                            "text": "ویرایش یادداشت",
+                            "icon": {
+                              "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/edit.png",
+                              "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/edit.png",
+                              "icon_name": "EDIT",
+                              "icon_color": "ICON_SECONDARY"
+                            },
+                            "disabled": false,
+                            "action": {
+                              "type": "NOTE",
+                              "payload": {
+                                "@type": "type.googleapis.com/widgets.NotePayload",
+                                "post_token": "gav4vsr1",
+                                "max_character_count": 256
+                              },
+                              "page_pop_link": false
+                            },
+                            "alignment": "RIGHT",
+                            "state": "STATE_UNKNOWN"
+                          },
+                          {
+                            "text": "حذف یادداشت",
+                            "icon": {
+                              "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_primary/v1/trash_o.png",
+                              "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_primary/v1/trash_o.png",
+                              "icon_name": "TRASH_O",
+                              "icon_color": "ICON_PRIMARY"
+                            },
+                            "disabled": false,
+                            "action": {
+                              "type": "MAKE_NETWORK_CALL",
+                              "payload": {
+                                "@type": "type.googleapis.com/widgets.MakeNetworkCallPayload",
+                                "grpc_request_path": "/yaad_v2.YaadV2/DeleteNoteV2",
+                                "rest_request_path": "/yaad/delete-note-v2",
+                                "request_data": {
+                                  "@type": "type.googleapis.com/yaad_v2.DeleteNoteV2Request.RequestData",
+                                  "token": "gav4vsr1"
+                                },
+                                "needs_auth": true
+                              },
+                              "page_pop_link": false
+                            },
+                            "alignment": "RIGHT",
+                            "state": "STATE_UNKNOWN"
+                          }
+                        ],
+                        "banner": {
+                          "title": "",
+                          "text": "",
+                          "image_url": ""
+                        }
+                      },
+                      "display_type": "LOAD_MENU_DISPLAY_TYPE_BOTTOM_SHEET"
+                    },
+                    "page_pop_link": false
+                  },
+                  "alt_text": "",
+                  "disable": false
+                }
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "86016ec3-d88b-4232-97e6-937b669d5a40",
+            "__NORMALIZED_WIDGET_V2__": true
+          }
+        ],
+        "STATIC": [
+          {
+            "widgetType": "SELECTOR_ROW",
+            "visibilityConditions": [],
+            "uid": "716d53f7-1df6-4032-be88-9887a608f5aa",
+            "normalizerId": "2cf19502-7f57-410f-ad4d-c7f9fafecfb5",
+            "dto": {
+              "widget_type": "SELECTOR_ROW",
+              "data": {
+                "@type": "type.googleapis.com/widgets.SelectorRowData",
+                "title": "گزارش آگهی",
+                "image_url": "",
+                "action": {
+                  "type": "OPEN_FORM_PAGE",
+                  "payload": {
+                    "@type": "type.googleapis.com/widgets.OpenFormPagePayload",
+                    "grpc_servicer": "/post_quality.PostQualityFeedback/GetFeedbackForm",
+                    "request_data": {
+                      "@type": "type.googleapis.com/post_quality.GetFeedbackFormRequest.RequestData",
+                      "post_token": "gav4vsr1"
+                    },
+                    "rest_request_path": "/v8/post-quality/feedback-form"
+                  },
+                  "page_pop_link": false
+                },
+                "has_divider": true,
+                "has_notification": false,
+                "icon": {
+                  "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/report.png",
+                  "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/report.png",
+                  "icon_name": "REPORT",
+                  "icon_color": "ICON_SECONDARY"
+                },
+                "notification_text": "",
+                "description": "",
+                "has_arrow": false,
+                "small": false,
+                "last_notification_date": "0001-01-01T00:00:00Z",
+                "uid": "",
+                "fullwidth": false,
+                "truncate_title": false
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "716d53f7-1df6-4032-be88-9887a608f5aa",
+            "__NORMALIZED_WIDGET_V2__": true
+          }
+        ],
+        "BUSINESS_SECTION": [
+          {
+            "widgetType": "LAZY_SECTION",
+            "visibilityConditions": [],
+            "uid": "047411bd-41e4-4ed6-8887-4d4181dc9120",
+            "normalizerId": "af1745c5-7c6e-4042-8132-2ea6ddcb1a48",
+            "dto": {
+              "widget_type": "LAZY_SECTION",
+              "data": {
+                "@type": "type.googleapis.com/widgets.LazySectionData",
+                "rest_request_path": "/v8/premium-user/post-page/business-data/gav4vsr1/lazy",
+                "grpc_request_path": "/premium_panel.PremiumPanel/GetPostBusinessLazyWidgets",
+                "request_data": {
+                  "@type": "type.googleapis.com/premium_panel.GetPostBusinessLazyWidgetsRequest.RequestData",
+                  "post_token": "gav4vsr1"
+                }
+              },
+              "visibility_condition": [],
+              "uid": ""
+            },
+            "KEY_PROP_NAME": "047411bd-41e4-4ed6-8887-4d4181dc9120",
+            "__NORMALIZED_WIDGET_V2__": true
+          }
+        ]
+      },
+      "share": {
+        "title": "۴۱متر _ طبقه اول _ شهرک ولیعصر _ تک واحدی",
+        "web_url": "https://divar.ir/v/gav4vsr1",
+        "image_url": ""
+      },
+      "webengage": {
+        "status": "",
+        "rent": 0,
+        "gender": "",
+        "cat_2": "residential-sell",
+        "business_type": "premium-panel",
+        "token": "gav4vsr1",
+        "category": "apartment-sell",
+        "city": "tehran",
+        "cat_1": "real-estate",
+        "originality": "",
+        "cat_3": "apartment-sell",
+        "image_count": 17,
+        "brand_model": "",
+        "credit": 0,
+        "price": 3300000000,
+        "source_view": "",
+        "business_ref": "dQVUqAdm_UfjjsVjo",
+        "district": "shahrak-e-vali-e-asr"
+      }
+    },
+    "hasError": false,
+    "hasSSRUnauthorizedError": false
+  },
+  "httpError": {
+    "is404": false,
+    "is410": false,
+    "is301": false,
+    "is302": false
+  },
+  "auth": {
+    "source": null,
+    "error": null,
+    "confirmSent": false,
+    "loading": false,
+    "canReplacePhone": true,
+    "resendEnabled": true,
+    "requiredUserType": null,
+    "shouldUseRwvLogin": false,
+    "autoSubmit": true
+  },
+  "user": {
+    "isLoggedIn": false,
+    "data": {},
+    "business": {
+      "loading": false,
+      "hasError": false,
+      "showCreateNewBusinessLink": false
+    },
+    "showConnectionBanner": false,
+    "showIosInstallationBanner": true,
+    "isLogoutConfirmationAlertOpen": false,
+    "isBlacklisted": null
+  },
+  "history": {
+    "length": 0
+  },
+  "chat": {
+    "hasUnreadChat": false
+  },
+  "modalPage": {
+    "isOpen": false,
+    "submitLoading": false,
+    "submissionButton": null,
+    "history": [],
+    "requestCache": {},
+    "currentPageIndex": -1
+  },
+  "multiCity": {
+    "selectedCities": [],
+    "prevSelectedCities": [],
+    "subtitle": "حداقل یک شهر را انتخاب کنید.",
+    "shouldShowCityTooltip": false,
+    "onClose": null
+  },
+  "searchAssistant": {
+    "messages": [],
+    "isLoading": true,
+    "isRestartLoading": false,
+    "errorMessage": null,
+    "restartErrorMessage": null,
+    "isWaiting": false,
+    "isWaitingForSuggestions": false,
+    "waitingText": "",
+    "lastAnimatedMessageTimestamp": null,
+    "isAnimating": false,
+    "scrollPosition": null,
+    "isScrollButtonVisible": false,
+    "isAutoScrollEnabled": true,
+    "suggestions": [],
+    "feedback": null,
+    "isFeedbackVisible": true,
+    "isSuggestionsVisible": true,
+    "isSTTEnabled": false,
+    "pollInterval": 1000,
+    "latestPathConversationId": null,
+    "isSelectPostsModeActive": false,
+    "selectedPosts": [],
+    "isPostSelectionEnabled": false
+  },
+  "bookmarks": {
+    "posts": [],
+    "searches": [],
+    "postsIsLoading": true,
+    "postsError": null,
+    "searchesIsLoading": true,
+    "searchesError": null
+  },
+  "premiumPanel": {
+    "landing": {
+      "pageTitle": "",
+      "isNotFound": false,
+      "initialLoading": false,
+      "initialError": null,
+      "contentLoading": false,
+      "contentError": null,
+      "loadMoreLoading": false,
+      "loadMoreError": null,
+      "headerWidgets": [],
+      "postRowWidgets": [],
+      "pagination": {
+        "hasNext": false,
+        "lastItemIdentifier": ""
+      }
+    }
+  },
+  "review": {
+    "skipped": false
+  }
+}
