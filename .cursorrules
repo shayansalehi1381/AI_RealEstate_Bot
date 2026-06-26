@@ -1,0 +1,18 @@
+# AI Real Estate Project Rules & Skills
+
+## Technology Stack
+- Language: Python 3
+- Libraries: python-telegram-bot, sqlite3, requests, beautifulsoup4
+- Code Style: Clean, modular, with clear comments in Persian or English.
+
+## Agent Skills & Behaviors
+1. **Database Skill**: Always use safe SQL queries with parameterized inputs to prevent SQL injection when interacting with SQLite.
+2. **Telegram Bot Skill**: When implementing the Telegram bot, use asynchronous programming (async/await) as required by the latest python-telegram-bot library.
+3. **Scraping Skill**: Always include error handling (try/except) and a random delay between requests to avoid getting blocked by targets.
+4. **AI Analysis Skill**: Structure prompt templates clearly when sending data to LLMs for property price evaluation.
+
+## Project Structure
+- `scraper.py`: Handles data extraction.
+- `database.py`: Handles saving and fetching data.
+- `bot.py`: Handles the Telegram bot logic.
+- `config.py`: Stores tokens and settings securely.
