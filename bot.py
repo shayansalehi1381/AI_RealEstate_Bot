@@ -7,7 +7,8 @@ import logging
 import json
 import re
 from typing import Optional, Union
-
+from telegram.request import HTTPXRequest
+from config import ADMIN_CHAT_ID, TELEGRAM_BOT_TOKEN, NEIGHBORHOOD_AVERAGES, PROXY_URL
 from telegram import Bot, InlineKeyboardButton, InlineKeyboardMarkup, Update
 from telegram.ext import (
     Application,
@@ -19,7 +20,7 @@ from telegram.ext import (
     filters,
 )
 
-from config import ADMIN_CHAT_ID, TELEGRAM_BOT_TOKEN, NEIGHBORHOOD_AVERAGES
+from config import PROXY_URL, ADMIN_CHAT_ID, TELEGRAM_BOT_TOKEN, NEIGHBORHOOD_AVERAGES
 from database import (
     get_latest_properties,
     get_total_properties_count,
@@ -123,7 +124,6 @@ def _build_alert_message(
 
     return "\n".join(lines)
 
-
 async def send_property_alert(
     title: str,
     price: float,
@@ -153,7 +153,10 @@ async def send_property_alert(
     message = _build_alert_message(title, price, area, location, rooms, link, ai_analysis=ai_analysis)
 
     try:
-        bot = Bot(token=TELEGRAM_BOT_TOKEN)
+        # ایجاد تنظیمات پروکسی برای اتصال امن به تلگرام
+        req = HTTPXRequest(proxy=PROXY_URL)
+        bot = Bot(token=TELEGRAM_BOT_TOKEN, request=req)
+        
         await bot.send_message(
             chat_id=int(target_chat_id),
             text=message,
@@ -165,7 +168,6 @@ async def send_property_alert(
     except Exception as exc:
         logger.error("خطا در ارسال آلارم: %s", exc)
         return False
-
 
 async def menu_callback_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     """پاسخ به کلیک روی دکمه‌های شیشه‌ای منو (یکپارچه‌سازی و رفع تداخل)."""
@@ -633,11 +635,28 @@ async def back_to_main_menu_callback(update: Update, context: ContextTypes.DEFAU
 
 def main() -> None:
     """اجرای ربات با polling."""
+    
+    # تنظیم همه تایم‌اوت‌ها به صورت یکجا داخل آبجکت ریکوئست
+    req = HTTPXRequest(
+        proxy=PROXY_URL,
+        connect_timeout=60.0,  # افزایش زمان اتصال اولیه برای شبکه تور
+        read_timeout=60.0,     # افزایش زمان خواندن داده‌ها برای شبکه تور
+        write_timeout=60.0
+    )
+    
+    # ساخت اپلیکیشن بدون متد pool_timeout که خطا می‌داد
     application = (
         Application.builder()
         .token(TELEGRAM_BOT_TOKEN)
+        .request(req)
+        .get_updates_request(req)  # اعمال همان تنظیمات صبورانه برای دریافت پیام‌ها
         .build()
     )
+    
+    # بقیه کدهای تابع main (مثل add_handlerها) دست‌نخورده باقی بمانند...
+    
+    # بقیه کدهای ربات...
+
     # ثبت هندلرهای دستورات و دکمه‌ها (فقط یک هندلر برای CallbackQueryHandler جهت جلوگیری از تداخل)
     application.add_handler(CommandHandler("start", start_command))
     
